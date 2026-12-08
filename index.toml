@@ -6,7 +6,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dinomon.snbt"
-hash = "c6d6d470a37989e9474e449b53fd0622965705c89f0782bf7be346c44ee2de8c"
+hash = "dc08b58408cc7b9e218188c624320dad154003b1a06c4f4c748931a359576e14"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -14,7 +14,7 @@ hash = "d7dd511fa89cc9066374f537d8e9259d6caff8fe7db0a0a04db3af393100e0a4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b51cb89f09a893d77d36ff5d1b4b43ee659d96bb1a21e8096ce3e692c7cfb85f"
+hash = "6f19a1483d5db0c85c77b0a5b0b2c84b8e311697f03b7808a6a835f97fd8fb32"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -33,7 +33,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "4e304ff4899df23bfd0eeabba8a74ab06658adfa9943373d45b9c8e5c753272c"
+hash = "1f931dd4a4c1fc1b861b24c1bdc232c7293f845109a7c93c2b5703c5afdc8052"
 metafile = true
 
 [[files]]
