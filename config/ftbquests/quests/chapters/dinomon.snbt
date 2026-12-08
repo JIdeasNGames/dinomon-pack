@@ -44,6 +44,7 @@
 		{
 			dependencies: ["577770D8A3DD2BD0"]
 			id: "5279C3F6D58702E6"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 2
@@ -69,6 +70,7 @@
 		}
 		{
 			id: "6C85D77158CBD00A"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "6050427C0BBBBDD3"
 				item: {
@@ -89,6 +91,7 @@
 		{
 			dependencies: ["6C85D77158CBD00A"]
 			id: "60F4C65824A570DE"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "24BC72E6DFF78B6E"
@@ -117,6 +120,7 @@
 		{
 			dependencies: ["577770D8A3DD2BD0"]
 			id: "26A0737B10786FBF"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "047D6F07ADB61502"
 				type: "xp"
@@ -133,6 +137,7 @@
 		}
 		{
 			id: "5B5C6D349F591E16"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "1DE897D44FD0AC78"
@@ -164,6 +169,7 @@
 		{
 			dependencies: ["5B5C6D349F591E16"]
 			id: "04D3B1FA9FF3D449"
+			hide_until_deps_complete: true
 			rewards: [{
 				count: 4
 				id: "5ABCC473292444AC"
@@ -184,6 +190,7 @@
 		{
 			dependencies: ["04D3B1FA9FF3D449"]
 			id: "6D131737677697C8"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "120CDA13D92E7E3C"
 				item: {
@@ -202,6 +209,7 @@
 		}
 		{
 			id: "53332A3FFABEBC8F"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 3
@@ -231,6 +239,7 @@
 		}
 		{
 			id: "072A6B962BEF0746"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "2C12D3A2F7B3EA29"
@@ -260,6 +269,7 @@
 		}
 		{
 			id: "053B343B474A054E"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "690E2A05F6DC3FB6"
 				item: {
@@ -278,6 +288,7 @@
 		}
 		{
 			id: "79DAAA738EF4DB6A"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "43F5792286AAFAC3"
 				type: "xp"
@@ -295,6 +306,7 @@
 		{
 			dependencies: ["072A6B962BEF0746"]
 			id: "5A15FBD4A73C349A"
+			hide_until_deps_complete: true
 			rewards: [{
 				count: 2
 				id: "17592ED089E4F468"
@@ -314,6 +326,7 @@
 		}
 		{
 			id: "3CCC48DE505B05BF"
+			hide_until_deps_complete: true
 			rewards: [{
 				count: 2
 				id: "41A28C0ECD199B40"
@@ -333,6 +346,7 @@
 		}
 		{
 			id: "7D0FF20C54D56BC6"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 3
@@ -361,6 +375,7 @@
 		{
 			dependencies: ["7D0FF20C54D56BC6"]
 			id: "54A0AA179C7A9E44"
+			hide_until_deps_complete: true
 			rewards: [{
 				count: 2
 				id: "17E3914DB225DC13"
@@ -382,6 +397,7 @@
 		{
 			dependencies: ["54A0AA179C7A9E44"]
 			id: "7B2CD1902A629AC0"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 2
@@ -410,6 +426,7 @@
 		{
 			dependencies: ["7D0FF20C54D56BC6"]
 			id: "32208E44761FEAC0"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "70D59D89F031F998"
@@ -437,6 +454,7 @@
 		{
 			dependencies: ["32208E44761FEAC0"]
 			id: "667985C5AEA2AAB0"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "16A980A6AB77FFE5"
@@ -464,6 +482,7 @@
 		{
 			dependencies: ["667985C5AEA2AAB0"]
 			id: "79F21F463C14FFCC"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "1EE3BBA589BE5F6C"
@@ -493,6 +512,7 @@
 		{
 			dependencies: ["7D0FF20C54D56BC6"]
 			id: "011BA6D99FABFF96"
+			hide_until_deps_complete: true
 			rewards: [{
 				id: "5E03E0D17670B4E4"
 				item: {
@@ -512,6 +532,7 @@
 		}
 		{
 			id: "013C278E2844975B"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 6
@@ -539,6 +560,7 @@
 		}
 		{
 			id: "4C04971B5DFCAD69"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "169A5BBD37C5D18C"
@@ -565,6 +587,7 @@
 		}
 		{
 			id: "2551B572BCE0C926"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "52794737BF388468"
@@ -592,6 +615,7 @@
 		{
 			dependencies: ["4C04971B5DFCAD69"]
 			id: "0FAA969FE0DF88B8"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 2
@@ -619,6 +643,7 @@
 		}
 		{
 			id: "42084A3FC334B23E"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "25A5619F693EE42D"
@@ -652,6 +677,7 @@
 				"60F4C65824A570DE"
 			]
 			id: "7A65751A4DE31819"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					count: 5
