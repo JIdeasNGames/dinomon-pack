@@ -1,6 +1,6 @@
 {
-	chapter.61E4E5666CEC58FB.chapter_subtitle: ["Dig up the past. Bring it back to life."]
-	chapter.61E4E5666CEC58FB.title: "Dinomon"
+	chapter.69B8FF55586DF5DF.chapter_subtitle: ["Dig up the past. Bring it back to life."]
+	chapter.69B8FF55586DF5DF.title: "Dinomon"
 	quest.04D3B1FA9FF3D449.quest_desc: [
 		"Rough fossils have to be cleaned on a Cleaning Table, with a brush in your inventory."
 		"Cleaning reveals a skeleton piece: a skull, torso, legs or tail."
@@ -16,36 +16,61 @@
 	quest.0A815ADC263B7ED5.quest_desc: ["A collection to rival any in the world."]
 	quest.0A815ADC263B7ED5.quest_subtitle: "Reach a Platinum museum rating"
 	quest.0A815ADC263B7ED5.title: "Natural History"
-	quest.10BACC75DE9718E9.quest_desc: ["Rampaging alphas are bigger, meaner and stronger than any wild dino. Be ready."]
-	quest.10BACC75DE9718E9.quest_subtitle: "Defeat a Rampaging alpha"
-	quest.10BACC75DE9718E9.title: "Alpha Hunter"
-	quest.166382A8A103BE43.quest_desc: ["Tar is deadly: it drags you under. A Lasso hauls stuck dinos (and friends) out from a distance."]
-	quest.166382A8A103BE43.quest_subtitle: "Get a Lasso"
-	quest.166382A8A103BE43.title: "Rope Trick"
+	quest.11EE1B9ACE572A6F.quest_desc: [
+		"Amber ore shows up underground. Amber is spent at the Paleontologist and used in many recipes."
+		"Mine some amber."
+	]
+	quest.11EE1B9ACE572A6F.quest_subtitle: "The currency of the past"
+	quest.11EE1B9ACE572A6F.title: "Amber Prospector"
+	quest.13E0A1DBE545090C.quest_desc: ["The Fang Syndicate poaches dinos and raids villages. Their outposts fly red banners."]
+	quest.13E0A1DBE545090C.quest_subtitle: "Find a Syndicate outpost"
+	quest.13E0A1DBE545090C.title: "Enemy Territory"
+	quest.1A36AF47DC5E2102.quest_desc: ["Beat a Fang Syndicate grunt in battle."]
+	quest.1A36AF47DC5E2102.quest_subtitle: "Defeat a Syndicate grunt"
+	quest.1A36AF47DC5E2102.title: "Poacher Problem"
 	quest.1CEEB32B90CDD866.quest_desc: ["Keep filling your halls."]
 	quest.1CEEB32B90CDD866.quest_subtitle: "Reach a Silver museum rating"
 	quest.1CEEB32B90CDD866.title: "Popular Exhibit"
-	quest.26D22F3BB21BEECF.quest_desc: ["Earn the highest rank in the League."]
-	quest.26D22F3BB21BEECF.quest_subtitle: "The final license test"
-	quest.26D22F3BB21BEECF.title: "Master Fighter"
+	quest.1FE84D4202DBE34D.quest_desc: ["Back to any League arena. The test gets harder with every rank."]
+	quest.1FE84D4202DBE34D.quest_subtitle: "Beat a League leader again"
+	quest.1FE84D4202DBE34D.title: "Silver License"
+	quest.242F4BE6BDAF4FC3.quest_desc: ["Earn the highest rank in the League."]
+	quest.242F4BE6BDAF4FC3.quest_subtitle: "The final license test"
+	quest.242F4BE6BDAF4FC3.title: "Master Fighter"
 	quest.32208E44761FEAC0.quest_desc: ["Some dinos travel in herds. Take on the whole group in a multi battle."]
 	quest.32208E44761FEAC0.quest_subtitle: "Beat a whole herd"
 	quest.32208E44761FEAC0.title: "Stampede Survivor"
-	quest.3A38E768EA571E26.quest_desc: ["Villagers will tell you about a beast that terrorized them. Track it down."]
-	quest.3A38E768EA571E26.quest_subtitle: "Hunt the beast that hurt a village"
-	quest.3A38E768EA571E26.title: "Avenger"
+	quest.335B7008B68D53AA.quest_desc: [
+		"A Field Box holds the dinos you aren't carrying. Pick one and press 'Let roam' to let it live around the box."
+		"Roaming dinos learn slowly, and help out: plant-eaters pick and replant ripe crops, big tree-pullers fell trees,"
+		"and hunters guard the field. Put a chest next to the box to collect the harvest."
+	]
+	quest.335B7008B68D53AA.quest_subtitle: "Craft a Field Box"
+	quest.335B7008B68D53AA.title: "Home on the Range"
+	quest.35DCDA2B179BE0CD.quest_desc: [
+		"The brush you carry sets the quality of every fossil you clean."
+		"Iron, gold, diamond and amber brushes each raise the range. Higher quality fossils revive stronger dinos."
+	]
+	quest.35DCDA2B179BE0CD.quest_subtitle: "Craft a better brush"
+	quest.35DCDA2B179BE0CD.title: "A Finer Touch"
+	quest.394BCD54C58E84B8.quest_desc: ["Villagers will tell you about a beast that terrorized them. Track it down."]
+	quest.394BCD54C58E84B8.quest_subtitle: "Hunt the beast that hurt a village"
+	quest.394BCD54C58E84B8.title: "Avenger"
 	quest.3CCC48DE505B05BF.quest_desc: ["Pair two compatible dinos to produce eggs with inherited traits."]
 	quest.3CCC48DE505B05BF.quest_subtitle: "Craft a Breeding Chamber"
 	quest.3CCC48DE505B05BF.title: "New Generations"
-	quest.42084A3FC334B23E.quest_desc: ["The Syndicate Warlord leads the poachers. Build your strongest party and end this."]
-	quest.42084A3FC334B23E.quest_subtitle: "Defeat a Syndicate Warlord"
-	quest.42084A3FC334B23E.title: "Warlord Slayer"
-	quest.43853051160AACC4.quest_desc: [
+	quest.3DC3493E64BA71EB.quest_desc: [
 		"Corrupted creatures roam at night with glowing eyes. Defeat one and burn the corruption out."
 		"Ember Shards are the key."
 	]
-	quest.43853051160AACC4.quest_subtitle: "Burn out a corruption"
-	quest.43853051160AACC4.title: "Purifier"
+	quest.3DC3493E64BA71EB.quest_subtitle: "Burn out a corruption"
+	quest.3DC3493E64BA71EB.title: "Purifier"
+	quest.42084A3FC334B23E.quest_desc: ["The Syndicate Warlord leads the poachers. Build your strongest party and end this."]
+	quest.42084A3FC334B23E.quest_subtitle: "Defeat a Syndicate Warlord"
+	quest.42084A3FC334B23E.title: "Warlord Slayer"
+	quest.483B9ED010817B22.quest_desc: ["The heart of any paleontologist's lab. Clean fossils go in, living dinos come out."]
+	quest.483B9ED010817B22.quest_subtitle: "Craft a Revival Chamber"
+	quest.483B9ED010817B22.title: "The Revival Chamber"
 	quest.4A17B373767326F4.quest_desc: [
 		"League arenas stand in savanna villages: sand floors, stone stands and a leader on a golden dais."
 		"Right-click the leader to take your license test. Their team is built for the rank you're trying to earn."
@@ -56,24 +81,28 @@
 	quest.4C04971B5DFCAD69.quest_desc: ["When the Syndicate raids a village or ambushes a caravan, help drive them off."]
 	quest.4C04971B5DFCAD69.quest_subtitle: "Defend a village from a raid"
 	quest.4C04971B5DFCAD69.title: "Ranger of the Plains"
-	quest.506298AE5CFE7781.quest_desc: ["Six dinos, all holding gear. Bring your best team."]
-	quest.506298AE5CFE7781.quest_subtitle: "Beat a League leader again"
-	quest.506298AE5CFE7781.title: "Gold License"
+	quest.50BDF7D2338D058B.quest_desc: [
+		"Spare amber has its uses: build with Blocks of Amber and Amber Lamps, or mix Amber Pigment"
+		"(2 amber, a dye and a bottle) and use it on your dino to try its next colour morph."
+		"Spare skeleton pieces? Feed one of a dino's own kind to it for a big XP boost, or sell them to a Paleontologist."
+	]
+	quest.50BDF7D2338D058B.quest_subtitle: "Craft an Amber Pigment"
+	quest.50BDF7D2338D058B.title: "Golden Resin"
+	quest.51392BA3E65F6CA6.quest_desc: ["Rampaging alphas are bigger, meaner and stronger than any wild dino. Be ready."]
+	quest.51392BA3E65F6CA6.quest_subtitle: "Defeat a Rampaging alpha"
+	quest.51392BA3E65F6CA6.title: "Alpha Hunter"
 	quest.54A0AA179C7A9E44.quest_desc: [
 		"A knocked-out dino won't fight again until it is healed. Salves heal; a Revival Herb wakes a KO'd dino."
 		"Sleeping in a bed heals your whole team."
 	]
 	quest.54A0AA179C7A9E44.quest_subtitle: "Craft Healing Salves"
 	quest.54A0AA179C7A9E44.title: "Field Medic"
-	quest.55F0F34DB87A65B5.quest_desc: ["Extract DNA from fossils and samples to unlock new species and better genes."]
-	quest.55F0F34DB87A65B5.quest_subtitle: "Craft a DNA Extractor"
-	quest.55F0F34DB87A65B5.title: "DNA Lab"
-	quest.56377612C3F74AD1.quest_desc: [
-		"Use a Skull on the Revival Chamber (it costs 1 Amber) and bring a dino back to life."
-		"For a stronger dino, mount all four pieces on a Skeleton Stand next to the chamber and use DNA of the species instead."
+	quest.55918685BBB72CA3.quest_desc: [
+		"The Primal Altar waits at the heart of the amber temple. With all eight keys, it opens."
+		"Beyond lies the Lost Valley: towering terrain, every kind of dino, and the strongest wild creatures in the world."
 	]
-	quest.56377612C3F74AD1.quest_subtitle: "Revive a dino from a fossil"
-	quest.56377612C3F74AD1.title: "It's Alive!"
+	quest.55918685BBB72CA3.quest_subtitle: "Open the Primal Altar"
+	quest.55918685BBB72CA3.title: "The Lost Valley"
 	quest.5704462D293154C3.quest_desc: [
 		"Each element has a site somewhere in the world, guarded by a Rampaging alpha:"
 		"an ice cave, a volcanic caldera, a coastal reef ruin, a windswept spire, a jungle ruin,"
@@ -98,58 +127,36 @@
 	]
 	quest.58FF5805D025A3E7.quest_subtitle: "Place a Museum Plaque"
 	quest.58FF5805D025A3E7.title: "Open a Museum"
-	quest.59C2A6756A58E8CD.quest_desc: ["The heart of any paleontologist's lab. Clean fossils go in, living dinos come out."]
-	quest.59C2A6756A58E8CD.quest_subtitle: "Craft a Revival Chamber"
-	quest.59C2A6756A58E8CD.title: "The Revival Chamber"
-	quest.5B06C3F367E8FD66.quest_desc: [
-		"The brush you carry sets the quality of every fossil you clean."
-		"Iron, gold, diamond and amber brushes each raise the range. Higher quality fossils revive stronger dinos."
-	]
-	quest.5B06C3F367E8FD66.quest_subtitle: "Craft a better brush"
-	quest.5B06C3F367E8FD66.title: "A Finer Touch"
 	quest.5B5C6D349F591E16.quest_desc: [
 		"Old dig sites are scattered across the world, with rough fossils still in the ground."
 		"A brush helps with the delicate work."
 	]
 	quest.5B5C6D349F591E16.quest_subtitle: "Find an abandoned dig site"
 	quest.5B5C6D349F591E16.title: "Into the Dig"
-	quest.5BF737AEC2CBD826.quest_desc: ["Beat a Fang Syndicate grunt in battle."]
-	quest.5BF737AEC2CBD826.quest_subtitle: "Defeat a Syndicate grunt"
-	quest.5BF737AEC2CBD826.title: "Poacher Problem"
 	quest.60F4C65824A570DE.quest_desc: ["Keep feeding, petting and battling alongside one dino until its affection is full."]
 	quest.60F4C65824A570DE.quest_subtitle: "Full affection"
 	quest.60F4C65824A570DE.title: "Best Friends"
-	quest.61D94FC24722F427.quest_desc: ["Back to any League arena. The test gets harder with every rank."]
-	quest.61D94FC24722F427.quest_subtitle: "Beat a League leader again"
-	quest.61D94FC24722F427.title: "Silver License"
 	quest.667985C5AEA2AAB0.quest_desc: ["Wild nests are guarded. Win the fight and claim an egg to hatch yourself."]
 	quest.667985C5AEA2AAB0.quest_subtitle: "Claim an egg from a wild nest"
 	quest.667985C5AEA2AAB0.title: "Nest Raider"
-	quest.672D1B2AAA7229EE.quest_desc: [
-		"When you first joined you chose a starter dino. It travels in your party."
-		"Press &eP&r to open your party, &eJ&r to toggle the party HUD and &eR&r for the battle HUD."
-		"Your partner levels up by battling and earns affection when you care for it."
-	]
-	quest.672D1B2AAA7229EE.quest_subtitle: "Press P to see your party"
-	quest.672D1B2AAA7229EE.title: "Your First Partner"
 	quest.6C85D77158CBD00A.quest_desc: ["Pet one of your dinos. Affection makes them stronger and braver in battle."]
 	quest.6C85D77158CBD00A.quest_subtitle: "Show some love"
 	quest.6C85D77158CBD00A.title: "Good Dino"
-	quest.6E70595471A04C91.quest_desc: [
-		"Amber ore shows up underground. Amber is spent at the Paleontologist and used in many recipes."
-		"Mine some amber."
+	quest.6CC28906E33E6897.quest_desc: [
+		"Use a Skull on the Revival Chamber (it costs 1 Amber) and bring a dino back to life."
+		"For a stronger dino, mount all four pieces on a Skeleton Stand next to the chamber and use DNA of the species instead."
 	]
-	quest.6E70595471A04C91.quest_subtitle: "The currency of the past"
-	quest.6E70595471A04C91.title: "Amber Prospector"
-	quest.73B936E94A8D7F1E.quest_desc: [
-		"The Primal Altar waits at the heart of the amber temple. With all eight keys, it opens."
-		"Beyond lies the Lost Valley: towering terrain, every kind of dino, and the strongest wild creatures in the world."
-	]
-	quest.73B936E94A8D7F1E.quest_subtitle: "Open the Primal Altar"
-	quest.73B936E94A8D7F1E.title: "The Lost Valley"
-	quest.73CA9056C7423A6C.quest_desc: ["Tar pits trap young dinos. Pull one free and it may take a liking to you."]
-	quest.73CA9056C7423A6C.quest_subtitle: "Save a dino from the tar"
-	quest.73CA9056C7423A6C.title: "Sticky Situation"
+	quest.6CC28906E33E6897.quest_subtitle: "Revive a dino from a fossil"
+	quest.6CC28906E33E6897.title: "It's Alive!"
+	quest.6CF2B59C9C76EB99.quest_desc: ["Six dinos, all holding gear. Bring your best team."]
+	quest.6CF2B59C9C76EB99.quest_subtitle: "Beat a League leader again"
+	quest.6CF2B59C9C76EB99.title: "Gold License"
+	quest.703E4F861F4A5646.quest_desc: ["Tar is deadly: it drags you under. A Lasso hauls stuck dinos (and friends) out from a distance."]
+	quest.703E4F861F4A5646.quest_subtitle: "Get a Lasso"
+	quest.703E4F861F4A5646.title: "Rope Trick"
+	quest.71374C5D90A6C5DE.quest_desc: ["Extract DNA from fossils and samples to unlock new species and better genes."]
+	quest.71374C5D90A6C5DE.quest_subtitle: "Craft a DNA Extractor"
+	quest.71374C5D90A6C5DE.title: "DNA Lab"
 	quest.79DAAA738EF4DB6A.quest_desc: [
 		"Many dinos have a field ability: felling trees, breaking rock, lighting the way and more."
 		"Press &eG&r to use your lead dino's ability."
@@ -162,10 +169,17 @@
 	]
 	quest.7A65751A4DE31819.quest_subtitle: "Own every species"
 	quest.7A65751A4DE31819.title: "Master Paleontologist"
-	quest.7C9A08ADBA77C7FF.quest_desc: ["The Fang Syndicate poaches dinos and raids villages. Their outposts fly red banners."]
-	quest.7C9A08ADBA77C7FF.quest_subtitle: "Find a Syndicate outpost"
-	quest.7C9A08ADBA77C7FF.title: "Enemy Territory"
+	quest.7BDD26DBE01CEA54.quest_desc: ["Tar pits trap young dinos. Pull one free and it may take a liking to you."]
+	quest.7BDD26DBE01CEA54.quest_subtitle: "Save a dino from the tar"
+	quest.7BDD26DBE01CEA54.title: "Sticky Situation"
 	quest.7D0FF20C54D56BC6.quest_desc: ["Walk up to a wild dino to start a battle. Win it with your party."]
 	quest.7D0FF20C54D56BC6.quest_subtitle: "Win a wild battle"
 	quest.7D0FF20C54D56BC6.title: "Wild at Heart"
+	quest.7F4EAE6A6FD8BA16.quest_desc: [
+		"When you first joined you chose a starter dino. It travels in your party."
+		"Press &eP&r to open your party, &eJ&r to toggle the party HUD and &eR&r for the battle HUD."
+		"Your partner levels up by battling and earns affection when you care for it."
+	]
+	quest.7F4EAE6A6FD8BA16.quest_subtitle: "Press P to see your party"
+	quest.7F4EAE6A6FD8BA16.title: "Your First Partner"
 }
