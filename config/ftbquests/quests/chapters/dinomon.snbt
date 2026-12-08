@@ -6,7 +6,7 @@
 	icon: {
 		id: "dinomon:amber"
 	}
-	id: "39E72E6A4678A247"
+	id: "1CC265992D9CC234"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -15,7 +15,7 @@
 			rewards: [
 				{
 					count: 3
-					id: "5684E6BA71B5534E"
+					id: "5E68A7CE8AB4CF1C"
 					item: {
 						count: 1
 						id: "dinomon:amber"
@@ -44,11 +44,11 @@
 		{
 			dependencies: ["577770D8A3DD2BD0"]
 			hide_until_deps_complete: true
-			id: "64B778FE5B95FE02"
+			id: "7431CB1A3E851A24"
 			rewards: [
 				{
 					count: 2
-					id: "64A505DE8900D9EA"
+					id: "730727A9EFD42A51"
 					item: {
 						count: 1
 						id: "dinomon:healing_salve"
@@ -62,7 +62,7 @@
 				}
 			]
 			tasks: [{
-				id: "6B44C20BA1428B1C"
+				id: "402178EFD182D5C1"
 				type: "checkmark"
 			}]
 			x: 1.55d
@@ -72,7 +72,7 @@
 			hide_until_deps_complete: true
 			id: "6C85D77158CBD00A"
 			rewards: [{
-				id: "2C6B8DDA467E1332"
+				id: "529DC5759430597E"
 				item: {
 					count: 1
 					id: "dinomon:hatchling_formula"
@@ -102,7 +102,7 @@
 					type: "item"
 				}
 				{
-					id: "46D2CCE6FBE1AD60"
+					id: "108E9BAB6F26D454"
 					type: "xp"
 					xp: 100
 				}
@@ -111,7 +111,7 @@
 			tasks: [{
 				advancement: "dinomon:best_friends"
 				criterion: ""
-				id: "14F92F2A010806DF"
+				id: "2E46F935BBF92BCB"
 				type: "advancement"
 			}]
 			x: 4.65d
@@ -120,9 +120,9 @@
 		{
 			dependencies: ["577770D8A3DD2BD0"]
 			hide_until_deps_complete: true
-			id: "559D868B39D8DB99"
+			id: "676D6B0E95BED680"
 			rewards: [{
-				id: "564CA8AFB5522467"
+				id: "1616191EA2600674"
 				type: "xp"
 				xp: 30
 			}]
@@ -149,7 +149,7 @@
 				}
 				{
 					count: 4
-					id: "77859A3641FABC76"
+					id: "3F1223CA6C175BC6"
 					item: {
 						count: 1
 						id: "dinomon:amber"
@@ -180,7 +180,7 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "743B680EE19DBC76"
+				id: "0098BC74B5FF05A8"
 				item: { count: 1, id: "dinomon:cleaning_table" }
 				type: "item"
 			}]
@@ -190,7 +190,7 @@
 		{
 			dependencies: ["04D3B1FA9FF3D449"]
 			hide_until_deps_complete: true
-			id: "7D5FB85554DF64E1"
+			id: "3D2E05D8A06CCECA"
 			rewards: [{
 				id: "120CDA13D92E7E3C"
 				item: {
@@ -209,11 +209,11 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "23A32C0782EF2768"
+			id: "7CEBCB4922063857"
 			rewards: [
 				{
 					count: 3
-					id: "002BCEFA73D362B3"
+					id: "24D179E2826C827B"
 					item: {
 						count: 1
 						id: "dinomon:dino_capsule"
@@ -271,7 +271,7 @@
 			hide_until_deps_complete: true
 			id: "053B343B474A054E"
 			rewards: [{
-				id: "02237AABA21F9C1D"
+				id: "020411F88F2D18E9"
 				item: {
 					count: 1
 					id: "dinomon:sprint_serum"
@@ -290,14 +290,14 @@
 			hide_until_deps_complete: true
 			id: "79DAAA738EF4DB6A"
 			rewards: [{
-				id: "441290252481F001"
+				id: "4F7A5DE22CDD1646"
 				type: "xp"
 				xp: 60
 			}]
 			tasks: [{
 				advancement: "dinomon:field_work"
 				criterion: ""
-				id: "57259876FB7F205C"
+				id: "7EEAD31E6AD6D5EF"
 				type: "advancement"
 			}]
 			x: 7.75d
@@ -306,10 +306,79 @@
 		{
 			dependencies: ["072A6B962BEF0746"]
 			hide_until_deps_complete: true
-			id: "6263CBF40542606A"
+			id: "58FF5805D025A3E7"
+			rewards: [{
+				count: 4
+				id: "5FEE3FE2CF385AC5"
+				item: {
+					count: 1
+					id: "dinomon:amber"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "646925CD37191C4A"
+				item: { count: 1, id: "dinomon:museum_plaque" }
+				type: "item"
+			}]
+			x: 10.85d
+			y: -3.1d
+		}
+		{
+			dependencies: ["58FF5805D025A3E7"]
+			hide_until_deps_complete: true
+			id: "1CEEB32B90CDD866"
+			rewards: [{
+				id: "7498F7D7847C0E6E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "dinomon:museum_silver"
+				criterion: ""
+				id: "13792D1E620EADB3"
+				type: "advancement"
+			}]
+			x: 12.4d
+			y: -3.1d
+		}
+		{
+			dependencies: ["1CEEB32B90CDD866"]
+			hide_until_deps_complete: true
+			id: "0A815ADC263B7ED5"
+			rewards: [
+				{
+					count: 32
+					id: "5EF2C00BC028922B"
+					item: {
+						count: 1
+						id: "dinomon:amber"
+					}
+					type: "item"
+				}
+				{
+					id: "07B16E25C4BF3CCC"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				advancement: "dinomon:museum_platinum"
+				criterion: ""
+				id: "66D16C283E447FB6"
+				type: "advancement"
+			}]
+			x: 13.95d
+			y: -3.1d
+		}
+		{
+			dependencies: ["072A6B962BEF0746"]
+			hide_until_deps_complete: true
+			id: "43F2644CBC1ECB39"
 			rewards: [{
 				count: 2
-				id: "261E5D3D18D2746C"
+				id: "5B80CF75BAEF8BE1"
 				item: {
 					count: 1
 					id: "dinomon:dna_vial"
@@ -329,7 +398,7 @@
 			id: "3CCC48DE505B05BF"
 			rewards: [{
 				count: 2
-				id: "2078D453C265A325"
+				id: "18C1F182CA6DFF49"
 				item: {
 					count: 1
 					id: "dinomon:hatchling_formula"
@@ -337,7 +406,7 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "17CDEE46FEA827AA"
+				id: "72760790777705DA"
 				item: { count: 1, id: "dinomon:breeding_chamber" }
 				type: "item"
 			}]
@@ -350,7 +419,7 @@
 			rewards: [
 				{
 					count: 3
-					id: "36103B68E0C75C95"
+					id: "51A7684128B895F4"
 					item: {
 						count: 1
 						id: "dinomon:healing_salve"
@@ -358,7 +427,7 @@
 					type: "item"
 				}
 				{
-					id: "3C5064B6EF34B7E0"
+					id: "44AEBA826A399FB9"
 					type: "xp"
 					xp: 40
 				}
@@ -397,11 +466,11 @@
 		{
 			dependencies: ["54A0AA179C7A9E44"]
 			hide_until_deps_complete: true
-			id: "0CE321D5F48C1D8E"
+			id: "307F3DEC5A553F20"
 			rewards: [
 				{
 					count: 2
-					id: "1274CF8FC747990F"
+					id: "6DE0AF782A489B72"
 					item: {
 						count: 1
 						id: "dinomon:mud_pack"
@@ -409,7 +478,7 @@
 					type: "item"
 				}
 				{
-					id: "7EE6100445DBBD8C"
+					id: "5FD40A58D92654FB"
 					type: "xp"
 					xp: 60
 				}
@@ -417,7 +486,7 @@
 			tasks: [{
 				advancement: "dinomon:tar_rescue"
 				criterion: ""
-				id: "02AE064D7BAF5AF5"
+				id: "18B78F5B17A18FAE"
 				type: "advancement"
 			}]
 			x: 3.1d
@@ -457,7 +526,7 @@
 			id: "667985C5AEA2AAB0"
 			rewards: [
 				{
-					id: "7EC1164976244252"
+					id: "5415A5CD92A055CB"
 					item: {
 						count: 1
 						id: "dinomon:hatchling_formula"
@@ -473,7 +542,7 @@
 			tasks: [{
 				advancement: "dinomon:nest_egg"
 				criterion: ""
-				id: "7928A4A93273AF33"
+				id: "54C470A3D514B761"
 				type: "advancement"
 			}]
 			x: 4.65d
@@ -482,10 +551,10 @@
 		{
 			dependencies: ["667985C5AEA2AAB0"]
 			hide_until_deps_complete: true
-			id: "708BCD1736E8EB19"
+			id: "2343263BCB7D430B"
 			rewards: [
 				{
-					id: "28338DB731879524"
+					id: "0784CA2A405A908D"
 					item: {
 						count: 1
 						id: "dinomon:hardy_heart"
@@ -512,9 +581,9 @@
 		{
 			dependencies: ["7D0FF20C54D56BC6"]
 			hide_until_deps_complete: true
-			id: "59D0B9A0CA343688"
+			id: "44CBED6769E8BF99"
 			rewards: [{
-				id: "7D92659C982343D6"
+				id: "16E04EA7C0AAA37B"
 				item: {
 					count: 1
 					id: "minecraft:spyglass"
@@ -524,7 +593,7 @@
 			tasks: [{
 				advancement: "dinomon:outpost"
 				criterion: ""
-				id: "59ED535A55E6B2B3"
+				id: "71CA15CAA465B189"
 				type: "advancement"
 			}]
 			x: 1.55d
@@ -532,7 +601,7 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "4901810EF11E7047"
+			id: "007D649AC502C0BD"
 			rewards: [
 				{
 					count: 6
@@ -544,7 +613,7 @@
 					type: "item"
 				}
 				{
-					id: "60DFF01E262E90EB"
+					id: "003E865582874300"
 					type: "xp"
 					xp: 60
 				}
@@ -552,7 +621,7 @@
 			tasks: [{
 				advancement: "dinomon:grunt"
 				criterion: ""
-				id: "4E45A3BEFA0CBA07"
+				id: "27EB006E7689C4FA"
 				type: "advancement"
 			}]
 			x: 3.1d
@@ -579,7 +648,7 @@
 			tasks: [{
 				advancement: "dinomon:raid_defended"
 				criterion: ""
-				id: "002A1DC6D4B53732"
+				id: "471F0EC31B36B656"
 				type: "advancement"
 			}]
 			x: 4.65d
@@ -587,10 +656,10 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "6E10AB6753706360"
+			id: "33B0A6A73FDEB2FC"
 			rewards: [
 				{
-					id: "43621B6FF6DF5D32"
+					id: "1A7D58D17E34B927"
 					item: {
 						count: 1
 						id: "dinomon:temper_tonic"
@@ -598,7 +667,7 @@
 					type: "item"
 				}
 				{
-					id: "5D3F2273B8DF0930"
+					id: "0D648D8A928D05A6"
 					type: "xp"
 					xp: 120
 				}
@@ -615,11 +684,11 @@
 		{
 			dependencies: ["4C04971B5DFCAD69"]
 			hide_until_deps_complete: true
-			id: "18F4620D88EB8391"
+			id: "026BDAD1C21E50C4"
 			rewards: [
 				{
 					count: 2
-					id: "072B205A13F316E6"
+					id: "735E19BC7EB10604"
 					item: {
 						count: 1
 						id: "dinomon:ember_shard"
@@ -627,7 +696,7 @@
 					type: "item"
 				}
 				{
-					id: "115340B5F3498306"
+					id: "08943FFCAD50581D"
 					type: "xp"
 					xp: 150
 				}
@@ -635,7 +704,7 @@
 			tasks: [{
 				advancement: "dinomon:purifier"
 				criterion: ""
-				id: "17E9401ABF69B84D"
+				id: "77EE4494CACD590C"
 				type: "advancement"
 			}]
 			x: 6.2d
@@ -654,7 +723,7 @@
 					type: "item"
 				}
 				{
-					id: "77D7A3399779DDB2"
+					id: "12BD6B8421329734"
 					type: "xp"
 					xp: 300
 				}
@@ -664,7 +733,7 @@
 			tasks: [{
 				advancement: "dinomon:warlord"
 				criterion: ""
-				id: "40BDD043C6D77687"
+				id: "32F264D37E6C2C8F"
 				type: "advancement"
 			}]
 			x: 7.75d
@@ -676,7 +745,7 @@
 			id: "4A17B373767326F4"
 			rewards: [{
 				count: 4
-				id: "08D1A0F89D265192"
+				id: "618EB85D59CAFCAE"
 				item: {
 					count: 1
 					id: "dinomon:amber"
@@ -696,9 +765,9 @@
 		{
 			dependencies: ["4A17B373767326F4"]
 			hide_until_deps_complete: true
-			id: "04DD01CE5BDFBC24"
+			id: "3B679F997781D5F1"
 			rewards: [{
-				id: "14D3747E0701C353"
+				id: "401258E035C8EB0D"
 				type: "xp"
 				xp: 200
 			}]
@@ -706,7 +775,7 @@
 			tasks: [{
 				advancement: "dinomon:license_silver"
 				criterion: ""
-				id: "109727A09D8CACCC"
+				id: "18B5C8BA3FA09A0E"
 				type: "advancement"
 			}]
 			x: 4.65d
@@ -714,9 +783,9 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "093B7A6EC6D15606"
+			id: "6A7C55E3210EAE87"
 			rewards: [{
-				id: "6683261436AE2999"
+				id: "1E4B57F261138198"
 				type: "xp"
 				xp: 400
 			}]
@@ -732,7 +801,7 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "0468CC121F30B4AC"
+			id: "70C4DD2F2D40684A"
 			rewards: [
 				{
 					count: 16
@@ -744,7 +813,7 @@
 					type: "item"
 				}
 				{
-					id: "23F9E893E85BBEA4"
+					id: "05A180E085E2A638"
 					type: "xp"
 					xp: 800
 				}
@@ -754,7 +823,7 @@
 			tasks: [{
 				advancement: "dinomon:license_master"
 				criterion: ""
-				id: "133B05EF280CCE19"
+				id: "36BE896635EDDBDF"
 				type: "advancement"
 			}]
 			x: 7.75d
@@ -763,7 +832,7 @@
 		{
 			dependencies: ["5B5C6D349F591E16"]
 			hide_until_deps_complete: true
-			id: "599C725C6DAF0504"
+			id: "31421E0FE3FD0FC8"
 			rewards: [{
 				count: 4
 				id: "4F32024CCDB5ECC2"
@@ -774,7 +843,7 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "33865EFE1AA062E3"
+				id: "5B8DB911857B9468"
 				item: { count: 1, id: "dinomon:iron_brush" }
 				type: "item"
 			}]
@@ -783,9 +852,9 @@
 		}
 		{
 			hide_until_deps_complete: true
-			id: "4D68DF98863308B2"
+			id: "5D8DD7A983B628DB"
 			rewards: [{
-				id: "599A7D3F37DF84F2"
+				id: "61137D086ECEAFFC"
 				type: "xp"
 				xp: 40
 			}]
@@ -816,7 +885,7 @@
 					type: "item"
 				}
 				{
-					id: "6925BED58B157B7A"
+					id: "765EE3473484305C"
 					type: "xp"
 					xp: 1000
 				}
@@ -826,7 +895,7 @@
 			tasks: [{
 				advancement: "dinomon:codex_complete"
 				criterion: ""
-				id: "555ED092B429C648"
+				id: "26B1C30DB781E4DB"
 				type: "advancement"
 			}]
 			x: 14.26d
