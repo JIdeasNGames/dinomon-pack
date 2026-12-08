@@ -1,0 +1,13 @@
+name = "Dinomon"
+author = "Dinomon"
+version = "0.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8d516f632d194f92166bcb7d763cbc797fcd455fc65c0c313ec4ba430a3eb03e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

@@ -1,0 +1,97 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dinomon.snbt"
+hash = "08dd74ec125771288280aa19727f5dea22c399dae0f0ccb4388131a7236d7c00"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "d7dd511fa89cc9066374f537d8e9259d6caff8fe7db0a0a04db3af393100e0a4"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "b51cb89f09a893d77d36ff5d1b4b43ee659d96bb1a21e8096ce3e692c7cfb85f"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "fdb7e062274ab2368883d2036d31ab8ece1f545bea7aec3bed99197fd3e41897"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "f3c4d5c31c4003c9123afe45cf9532560bff84b82e0a1ccec2ae74638de5ee87"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "26a0338aa5004b3b9cd7b91f4ebddc62fc49bb96b443ea2978e141b1e7dad1f6"
+metafile = true
+
+[[files]]
+file = "mods/dinomon.pw.toml"
+hash = "cc2cfbd36bb71ebcb1e52a4daf53e0c7dbd89949171d47308997c5f6de3d5fdd"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "0749fc314508a9b6713ff49aa477315b7f2eb0e688dce429ae0e8cb16123084a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "9a449738e08c440b310b656a56235d869f214cec4fa513da48c1d2374bc9ec06"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "016041d5b6d3e8440c4c855e078c97fc9816595c26e8b4fa73f354b4744725c0"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine.pw.toml"
+hash = "a1b1ef1538e7b7c1fc8bf9758c01c7adf48e9cb363e80a456bdc1120bb43ec41"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "6f6947587d90a34370aa25378a7862725c2f33de397e70249bc7184c595836de"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "b4bd29155a05bdc1689b404fd6e6c5bdd3e85f87c21211ee93f321c88c4919dd"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "ce280fc9a96e85d8d11fcbc95b858d522573603ddfc6526da37331b729fb26bc"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "06d87d931ef8502f0108f69304cd5298f2d75a509acadbe8e4e1a449fa02e867"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f9469d123d540be617c170245212e6248b1f3011a52f67e1d6501f12d2bbc892"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "7619afecb605337aec9d1bae91e97a3346b581e68108e4929aefe266d6dd240c"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "21e72c9fdaa60d25bbfca21110464509d8fd9e9a927a897a7590a370362c7d2d"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "17fb289d4785d06b98a2168533e7ff4a234111605cb25696e2b5db0407a61596"
+metafile = true
