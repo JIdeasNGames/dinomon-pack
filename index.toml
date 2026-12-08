@@ -33,7 +33,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "d5f4e036335b34088d304b412c929b74a6ef6b8b40f6cebb6dd44632255d0b64"
+hash = "a7a930518b8203a473afd7eee0f7e5f7a6ab6d96fb55efa0bbcb606decb8399f"
 metafile = true
 
 [[files]]
@@ -62,6 +62,11 @@ hash = "6f6947587d90a34370aa25378a7862725c2f33de397e70249bc7184c595836de"
 metafile = true
 
 [[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "79adbb4965e1fc458cd67d998372a4269b0c437d2628a0e806d3945c395e2d19"
+metafile = true
+
+[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "b4bd29155a05bdc1689b404fd6e6c5bdd3e85f87c21211ee93f321c88c4919dd"
 metafile = true
@@ -84,6 +89,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "7619afecb605337aec9d1bae91e97a3346b581e68108e4929aefe266d6dd240c"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "35fab9b3a5d49eb6749659f9ea55190906a1091e5e9aa9a5a09a70008f09b1e9"
 metafile = true
 
 [[files]]
