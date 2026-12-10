@@ -33,12 +33,12 @@ metafile = true
 
 [[files]]
 file = "mods/crawler.pw.toml"
-hash = "eb8fd67e11b71a49223f5bd501607a023befea26518d6de7c9672f3f215daa47"
+hash = "6df3118068d578b1b0ca2bb1756e6e7af259335182a309178320af80e9f32545"
 metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "c9cd4e4a4f4d5cc73b3fb46eb8018d6971916cb588880633524ad504b7fc8f0c"
+hash = "e0482c40ad875218d6d1f646a048a9890924b83ab5e12353c5181b65e8ce8a60"
 metafile = true
 
 [[files]]
