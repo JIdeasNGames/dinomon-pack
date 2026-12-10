@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/JIdeasNGames/dinomon-pack/main/dist/crawler.jar"
 hash-format = "sha512"
-hash = "12cb05f9e44e1af0486e6c98df6a58a4e56b5754d52da841805af494dbeb50d81009256990e7ab4fb7c29bf9b4892d413eeda2b1f897db8f15c71f1d2bc470de"
+hash = "d34df58debf8a883fb38538fb8c8133c02e8ebc669ee4d8508e9867f8769f0135e3460318e662307d41f6461f8bea3d7bb1cbea5fe89315348e6afbaee771697"
