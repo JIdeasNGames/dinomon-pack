@@ -17,6 +17,11 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "fa111d59ff8366c89faac04b522c66ae29a8b4544d16b8a8c7118d43f1dd9822"
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "d071f778553bc121e180b1ef0b66e8aef9ad3774b8469cd9047f03a9ac714eaa"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "fdb7e062274ab2368883d2036d31ab8ece1f545bea7aec3bed99197fd3e41897"
 metafile = true
@@ -32,13 +37,68 @@ hash = "26a0338aa5004b3b9cd7b91f4ebddc62fc49bb96b443ea2978e141b1e7dad1f6"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "f1de0081d88ca4326e71d15427cd0c99bdf6afa961ce7b5910288c0d62b134ab"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "7efefc413be6e07feec7fa16329646c354865c82e8db84bec3477518631c9941"
+metafile = true
+
+[[files]]
+file = "mods/corail-tombstone.pw.toml"
+hash = "ab9442aaa8a1a34e44daa4be1bdf78a10a2a694f67f36d73f89fc511b4303cce"
+metafile = true
+
+[[files]]
 file = "mods/crawler.pw.toml"
 hash = "6df3118068d578b1b0ca2bb1756e6e7af259335182a309178320af80e9f32545"
 metafile = true
 
 [[files]]
+file = "mods/creativecore.pw.toml"
+hash = "2303496f5cb09c7596a77c0b4b7fd92fc9bb2c1f9683d84853eccc32b09f35de"
+metafile = true
+
+[[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "e96619b600ed9115e418d6de3f08d36ac4f15051306108877016e92471a3af66"
+metafile = true
+
+[[files]]
 file = "mods/dinomon.pw.toml"
-hash = "5475e787cdb3fe22558783ce9b63a45515d9f3a593f122784ff022d2d58d6f0d"
+hash = "10b134e4447141691484d592980a521d3958de6fc8ff34e4c60b03f9eea9c18a"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "05d017c235d1538e3895031f7391d508732ff347fa1d46ef8009026f46551b2e"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "68f227c8435abd86575cb3cba4257c9fce1f41a86441bcfa441ce46cd2f181ee"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "d92607881c4693e806ceebbf2500bf7ea110e7b1be6ceb411b5cb47061cde413"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "c632d7eb8879918ff32d388574280d1c4f52f87706e03f4d485f96b8b56f6481"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "fa314c84580a3b0fadb519f10f8e3566dec976d4aaa754ae5043fde2bc3de33c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "99f044a1fd39009aac4116914a1a273cd5cd657316ae65a5b0e33e377d3ff0a3"
 metafile = true
 
 [[files]]
@@ -72,6 +132,11 @@ hash = "79adbb4965e1fc458cd67d998372a4269b0c437d2628a0e806d3945c395e2d19"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "00dab877a844c51b0af525340b47aedebd65e353c65eefda6f04073fe1a11640"
+metafile = true
+
+[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "b4bd29155a05bdc1689b404fd6e6c5bdd3e85f87c21211ee93f321c88c4919dd"
 metafile = true
@@ -87,8 +152,23 @@ hash = "06d87d931ef8502f0108f69304cd5298f2d75a509acadbe8e4e1a449fa02e867"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "50f294d096bf55ce16413744f923e791dfffdb7ddefd5f070c73d3af14351435"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "c9e21a1097b36b4b87846204c2e4f7af488551f154d7707de4adb7d84889b3e2"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "546cf5a6d57e5d0172b4f8ef50e99276be4ccbdecec22b39173b8b97b5818e4a"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "362e1b8784e2673ba6e68577fec20d773ab948b7c0414e4c5152c7d44dd0e3b1"
 metafile = true
 
 [[files]]
@@ -102,6 +182,51 @@ hash = "35fab9b3a5d49eb6749659f9ea55190906a1091e5e9aa9a5a09a70008f09b1e9"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "3ad11c3d96854e69388d920f7f2ab966a1f6600eed159cf40066195e6647d6ab"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "2b8f9dc3a6459f109dfe178c0776d9704193839063216f7065a89d8759bea210"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "0da21f1c53990692e08683e154d33e62caf0520c8e90617cdd8a905b2efb94da"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "aab949169be5db9c231b49c3d547381f2f8048bf9e30eec43fb9968890d6ed04"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "91597cde0bc50c62174a789d9b462f19f13da54c62786d4cb916c99a8bad6660"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "820875e320cf1052e723335c6fa32ee911ac61f3c80f95592cbc17c97e805e4a"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "1ed4650455a5901aae28d31d867ced00e02dc99114b1110877c655a780ee9066"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "188919020e78467b730462aa3dc2e7cdbda37a3921219494aa06f15efd467eee"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "1266f84b37270e41c07114a6a698a9482342c0a43fd23ca3d1e32b3d823a2f1d"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "21e72c9fdaa60d25bbfca21110464509d8fd9e9a927a897a7590a370362c7d2d"
 metafile = true
@@ -109,4 +234,24 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "17fb289d4785d06b98a2168533e7ff4a234111605cb25696e2b5db0407a61596"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "f3e0dce1ce5c7ed3a3ccd7217ddcfeeee4a2f85bc7293475f0ab5f3f6c5e7bd2"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "eab785ff85911e3b2106c3c90d6eea6184ac34f0603a8b41ed3f7de79ee243cb"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "609bf08ad9b7cae632d1d886baf4f9bfae581e3abcbb93f24cb76d4b2f6843ec"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "e11d60e17cbbd7157b3de0663dbc9abe516950725e1ea8a08528f1808e96b6b0"
 metafile = true

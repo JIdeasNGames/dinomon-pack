@@ -21,3 +21,8 @@ Every launch updates the pack automatically. There is nothing else to do.
 
 The pack uses the [packwiz](https://packwiz.infra.link/) format. `pack.toml` and `index.toml` list every file with its
 hash; `mods/*.pw.toml` point to where each mod is downloaded from. The Dinomon jar itself lives in `dist/`.
+
+## After installing
+Fresh Animations (a resource pack that makes vanilla mobs move more naturally) is downloaded for you but Minecraft keeps resource packs off until you turn them on: Options > Resource Packs > move "Fresh Animations" to the right.
+
+Distant Horizons draws far-away terrain and is demanding: if the game stutters, lower its quality in its settings (the button in Video Settings) or turn it off there.
