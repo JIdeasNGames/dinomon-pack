@@ -68,7 +68,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "ea68aa0b234f33037c3fce82a43cac2c5d226a7d3d9f4d6fb2c6cc8f691f835e"
+hash = "312cdd58f625593bc3b5638a70875ef26b5d3f9bb930ae249aedb5d1f093c437"
 metafile = true
 
 [[files]]
