@@ -1,8 +1,8 @@
 name = "Dinomon"
-filename = "dinomon-neoforge-1.21.1-0.9.13.jar"
+filename = "dinomon-neoforge-1.21.1-0.9.14.jar"
 side = "both"
 
 [download]
 url = "https://raw.githubusercontent.com/JIdeasNGames/dinomon-pack/main/dist/dinomon.jar"
 hash-format = "sha512"
-hash = "de02949efc0e8ca7f13d696e9a5ae63fc938b2e486fa2b40612cf59a93c136e3db0cdd73dd7c76b4cc0653da9851a3a768cffd508952d44a18db93e5761f480a"
+hash = "f12aac178e4794a328c543b3afc955ff7cd7058f864b2185196e853fc555f4fa2a3ecd90aff58235f8e39d6b63998eb2a195e441b176b8dfc9917db9f5f066b2"
