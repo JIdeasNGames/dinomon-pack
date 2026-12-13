@@ -38,7 +38,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "f1de0081d88ca4326e71d15427cd0c99bdf6afa961ce7b5910288c0d62b134ab"
+hash = "c9ac1c5258f5ed0ecec6089b7601d54c83cf7fbedfd8b82b0c17cdc70e3ea905"
 metafile = true
 
 [[files]]
@@ -68,7 +68,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "2913bcc60655b0b157590ef6f5bdb861e5343972961309a46dc8bcedb0578888"
+hash = "f4a508037d3fc5e1c4727db08a69bfd5c70459a27d2bc49937b474974757b2ac"
 metafile = true
 
 [[files]]
@@ -168,7 +168,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "468b479c9c3b69d1082ab7beff259bbbb4ea75eac454401545da47f96f029439"
+hash = "02ea47bdaf488bd035098d4f7d73f09f5b9788a68f993c6bc4c98a1c49d39bc5"
 metafile = true
 
 [[files]]
