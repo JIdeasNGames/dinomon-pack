@@ -68,7 +68,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "d0b227b2501ee37001b2830a9dae2510c67b612b3edda8797fa4a35e13a5eb7d"
+hash = "815ed7a20fd8fff510f8523b13c10918b7a7fa5d93afe8cc9297d7a2112d2ad5"
 metafile = true
 
 [[files]]
@@ -158,7 +158,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "c9e21a1097b36b4b87846204c2e4f7af488551f154d7707de4adb7d84889b3e2"
+hash = "4779e2f2ecc8907b154dc6698f9a3d75d1f4a8de1835b9ea877a4c0dbecd2329"
 metafile = true
 
 [[files]]
