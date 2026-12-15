@@ -1,8 +1,0 @@
-name = "Crawler Achievements"
-filename = "crawler-achievements-neoforge-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://raw.githubusercontent.com/JIdeasNGames/dinomon-pack/main/dist/crawler.jar"
-hash-format = "sha512"
-hash = "c0f0d3412e17706798eb6960bc3da1cceb9951aa9c5cc9d8ecb21e602fc84536d07c5ccbba18415992084be722f0704fc4f29a9fca52fe6c773a6e9868b20642"
