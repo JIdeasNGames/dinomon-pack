@@ -68,7 +68,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "24c229e3e29fa71603d9b57f08b2488cfd43afb33950128b19995f2e8cb2e7ad"
+hash = "fb93ac6b791c9bf2b3c97e3513edba8901db93c32f1d34bba8c5b904855fc4cc"
 metafile = true
 
 [[files]]
@@ -88,7 +88,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "c632d7eb8879918ff32d388574280d1c4f52f87706e03f4d485f96b8b56f6481"
+hash = "659c2c829a7e04189df9e8fb25c623118acbebb97eea8373315c4325aaae19f0"
 metafile = true
 
 [[files]]
