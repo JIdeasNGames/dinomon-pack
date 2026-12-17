@@ -18,7 +18,7 @@ hash = "fa111d59ff8366c89faac04b522c66ae29a8b4544d16b8a8c7118d43f1dd9822"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "d071f778553bc121e180b1ef0b66e8aef9ad3774b8469cd9047f03a9ac714eaa"
+hash = "8c76a03f2e750dcd00f7344345fb16dcced7822a82fdce339c91553da5c9d889"
 metafile = true
 
 [[files]]
@@ -63,7 +63,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "2303496f5cb09c7596a77c0b4b7fd92fc9bb2c1f9683d84853eccc32b09f35de"
+hash = "c34b62be76b2e9f8906df259012ea514c7daf61e5e41b4baf5a2ffb8797f8536"
 metafile = true
 
 [[files]]
@@ -73,7 +73,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "0b123eb6c3dd94ab1ca10d3816b617ce965dee0c977d5fae1ddfb3bc9da4c98c"
+hash = "0af1f9041527f931cf1aab39564ba4bad7f4ecc336dd5107a988e414823ddbe9"
 metafile = true
 
 [[files]]
@@ -208,7 +208,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "91597cde0bc50c62174a789d9b462f19f13da54c62786d4cb916c99a8bad6660"
+hash = "74752dbca8e3157ed96dc75418454b832a2dbbf2432d64dcba9e6ef507aacaa9"
 metafile = true
 
 [[files]]
