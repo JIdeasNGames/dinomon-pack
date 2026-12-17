@@ -37,6 +37,11 @@ hash = "26a0338aa5004b3b9cd7b91f4ebddc62fc49bb96b443ea2978e141b1e7dad1f6"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "d4ba52d093a21ebcb38102a55eb951b0f638ecd8173bad6c6afa6980b3eb0426"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "c9ac1c5258f5ed0ecec6089b7601d54c83cf7fbedfd8b82b0c17cdc70e3ea905"
 metafile = true
@@ -68,12 +73,12 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "fb93ac6b791c9bf2b3c97e3513edba8901db93c32f1d34bba8c5b904855fc4cc"
+hash = "0b123eb6c3dd94ab1ca10d3816b617ce965dee0c977d5fae1ddfb3bc9da4c98c"
 metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "05d017c235d1538e3895031f7391d508732ff347fa1d46ef8009026f46551b2e"
+hash = "499f2b2d29188f825a4a30b19ae29cd701f0d1f113a6beba2247504a5689df8d"
 metafile = true
 
 [[files]]
