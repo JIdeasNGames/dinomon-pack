@@ -73,7 +73,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "4406fb30488ed3162c3aa66a397ffacb6a319f52886b4e3706c4ba3af095e22d"
+hash = "665835d621c58eca1fbcd573142b903f256646c41496b3f7785f788a25ea3d21"
 metafile = true
 
 [[files]]
@@ -163,7 +163,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "4779e2f2ecc8907b154dc6698f9a3d75d1f4a8de1835b9ea877a4c0dbecd2329"
+hash = "3fc66e09d12f51c6e680e14ca3a4c14d1d0bb97c65c10f407448d254237f33d3"
 metafile = true
 
 [[files]]
@@ -198,7 +198,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "0da21f1c53990692e08683e154d33e62caf0520c8e90617cdd8a905b2efb94da"
+hash = "6f63a11152d2692e8be187805363f661d14b8733bed374e1992ede018fca917c"
 metafile = true
 
 [[files]]
