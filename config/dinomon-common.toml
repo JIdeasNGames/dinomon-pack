@@ -1,0 +1,3 @@
+#Stop vanilla animals from spawning (dodo chickens stay), and clear out wild ones already in the world.
+#Named, leashed, tamed, saddled or penned animals are always kept. Off by default.
+replaceVanillaAnimals = true

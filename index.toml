@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/dinomon-common.toml"
+hash = "06ceb2bb5aff391fbcd0b701e01227e91d75fd3def4f6783b880ecc853eb2f7f"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
@@ -73,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "61aa52ba9e5d7ba5103458dba0d8b9b90f67cb841159fa2582e376403ffe3092"
+hash = "f2d8d4b66afac995e611451474dc30755d12030c66e75b6e69098dda622243cb"
 metafile = true
 
 [[files]]
