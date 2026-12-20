@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "a0ac5fae6f4d6cbd5685a898258df10bdcfa0bc32c99fa2183d983a4ee490fe0"
+hash = "1906f82c15c813a8b2483c32087cc2c9693c15efbdf9b3bf58e05ddb17afd278"
 metafile = true
 
 [[files]]
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "74752dbca8e3157ed96dc75418454b832a2dbbf2432d64dcba9e6ef507aacaa9"
+hash = "1a7cc494348c53a304b59997764235c51f39add9838c614745c1029f493e1c99"
 metafile = true
 
 [[files]]
