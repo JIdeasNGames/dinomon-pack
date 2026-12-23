@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "670be61c8ca20b9b619bfca70f10871166ec1e69f65d9830affde6d8464019dd"
+hash = "143bf1adce27ea7c3be09ae28e3ba679db895afd0237329bdeaa201df2105321"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "02ea47bdaf488bd035098d4f7d73f09f5b9788a68f993c6bc4c98a1c49d39bc5"
+hash = "6960c7010de6f50296362246f10a0d8a55f6d0b5567b9114f503e4d5b337c2d8"
 metafile = true
 
 [[files]]
