@@ -77,12 +77,12 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "a6e49bc8adb6edc76ee547e0b354dc98b3e463cdd69b1d4cfb4b2d414b94b3d8"
+hash = "ac7a81a29ce4136706b05a83d518741c7422340354804152ab64415648878234"
 metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "499f2b2d29188f825a4a30b19ae29cd701f0d1f113a6beba2247504a5689df8d"
+hash = "e115892957ab00a4bd4652062dce82253a6d053da293a8ab20be8483fd46adc9"
 metafile = true
 
 [[files]]
