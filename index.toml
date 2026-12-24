@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "0ecba4f73efa8059544a4b842d651543c70d4c67ea18ecf099921dc8cd91ad43"
+hash = "407db5330ee24d8ba13e93607e07a10510d35bcea4d859032be592b943c8196b"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "5501d9eeda4a322e212668a63c7062280ad0ac20d6dc7d46ec6e1f0c2d72b18f"
+hash = "5d8b7a395b399931c33a8124c2d854b0f78290e97f23cc9cc66b39ed3d35e413"
 metafile = true
 
 [[files]]
