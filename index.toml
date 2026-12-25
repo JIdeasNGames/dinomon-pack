@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dinomon.snbt"
-hash = "610d305c51558fbfd8587bb08a88629a5de18058dfee48c63be7cea0015e4abf"
+hash = "970e147df53c98fca79c490d24a85f1e458ca103e65d887f3b39091d3679a48e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -18,7 +18,7 @@ hash = "d7dd511fa89cc9066374f537d8e9259d6caff8fe7db0a0a04db3af393100e0a4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fa111d59ff8366c89faac04b522c66ae29a8b4544d16b8a8c7118d43f1dd9822"
+hash = "c812b35efa91c3e177e4933d57d14e40ff2555b7e9788cbda21520b2ca13926b"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "27742506924bffd286870bb57740fbeb1fcf121c3f4cfac6750afd9307b65492"
+hash = "eb97f0af8f72a3d646e724f5531135617c2542dfb4c5356a382afa99b555d46e"
 metafile = true
 
 [[files]]
