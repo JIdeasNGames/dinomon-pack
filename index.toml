@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dinomon.snbt"
-hash = "0713662dabf5ce4154f1188f407d9c63649313da9b337f05f81563c2eec9cbca"
+hash = "610d305c51558fbfd8587bb08a88629a5de18058dfee48c63be7cea0015e4abf"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "d6617306085d9597c6aff158553824ad99dd535a79bb8314a125942fd4de975c"
+hash = "9317efda04e065983c89f0d3f15ad6131fd1843e8c964b5f391dad587a9d2965"
 metafile = true
 
 [[files]]

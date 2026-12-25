@@ -4,29 +4,36 @@
 	filename: "dinomon"
 	group: ""
 	icon: {
+		count: 1
 		id: "dinomon:amber"
 	}
-	id: "721CE77B66ACA66C"
+	id: "926F58A719451331"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [ ]
+			description: [
+				"Ancient creatures sleep in the stone beneath your feet."
+				"Dig up their fossils, clean them, revive them and raise them as partners."
+				"Battle wild dinos, help the villages and stand up to the Fang Syndicate."
+				""
+				"Tick this quest to begin."
+			]
 			id: "577770D8A3DD2BD0"
 			rewards: [
 				{
-					count: 3
-					id: "28060FE4A5A0A3F6"
+					id: "F941D9E5A0CB84BA"
 					item: {
-						count: 1
+						count: 3
 						id: "dinomon:amber"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "4D1455882D0E01B2"
 					item: {
-						count: 1
+						count: 2
 						id: "dinomon:healing_salve"
 					}
 					type: "item"
@@ -34,23 +41,33 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				id: "498E972EBA9A5DF2"
-				type: "checkmark"
-			}]
+			subtitle: "Dig up the past. Bring it back to life."
+			tasks: [
+				{
+					id: "498E972EBA9A5DF2"
+					type: "checkmark"
+				}
+			]
+			title: "Welcome to Dinomon"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["577770D8A3DD2BD0"]
+			dependencies: [
+				"577770D8A3DD2BD0"
+			]
+			description: [
+				"When you first joined you chose a starter dino. It travels in your party."
+				"Press &eP&r to open your party, &eJ&r to toggle the party HUD and &eR&r for the battle HUD."
+				"Your partner levels up by battling and earns affection when you care for it."
+			]
 			hide_until_deps_complete: true
-			id: "26E23DDE31B191FA"
+			id: "B707DA2376D75368"
 			rewards: [
 				{
-					count: 2
-					id: "688E947147FC4FF8"
+					id: "95FD062ECBD239D5"
 					item: {
-						count: 1
+						count: 2
 						id: "dinomon:healing_salve"
 					}
 					type: "item"
@@ -61,35 +78,56 @@
 					xp: 20
 				}
 			]
-			tasks: [{
-				id: "66CD361946CD2C18"
-				type: "checkmark"
-			}]
+			subtitle: "Press P to see your party"
+			tasks: [
+				{
+					id: "D291D1F6A29886F4"
+					type: "checkmark"
+				}
+			]
+			title: "Your First Partner"
 			x: 1.55d
 			y: 0.0d
 		}
 		{
+			dependencies: [
+				"B707DA2376D75368"
+			]
+			description: [
+				"Pet one of your dinos. Affection makes them stronger and braver in battle."
+			]
 			hide_until_deps_complete: true
 			id: "6C85D77158CBD00A"
-			rewards: [{
-				id: "02BD84371D7AABD9"
-				item: {
-					count: 1
-					id: "dinomon:hatchling_formula"
+			rewards: [
+				{
+					id: "B61EC03A43DAF1D7"
+					item: {
+						count: 1
+						id: "dinomon:hatchling_formula"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "dinomon:pet"
-				criterion: ""
-				id: "1BAA41AFFF54FADD"
-				type: "advancement"
-			}]
+			]
+			subtitle: "Show some love"
+			tasks: [
+				{
+					advancement: "dinomon:pet"
+					criterion: ""
+					id: "1BAA41AFFF54FADD"
+					type: "advancement"
+				}
+			]
+			title: "Good Dino"
 			x: 3.1d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6C85D77158CBD00A"]
+			dependencies: [
+				"6C85D77158CBD00A"
+			]
+			description: [
+				"Keep feeding, petting and battling alongside one dino until its affection is full."
+			]
 			hide_until_deps_complete: true
 			id: "60F4C65824A570DE"
 			rewards: [
@@ -102,40 +140,63 @@
 					type: "item"
 				}
 				{
-					id: "413CFD64968DE97F"
+					id: "909E83567343745A"
 					type: "xp"
 					xp: 100
 				}
 			]
 			shape: "heart"
-			tasks: [{
-				advancement: "dinomon:best_friends"
-				criterion: ""
-				id: "72FB466301563ADC"
-				type: "advancement"
-			}]
+			subtitle: "Full affection"
+			tasks: [
+				{
+					advancement: "dinomon:best_friends"
+					criterion: ""
+					id: "E3D36428849B939C"
+					type: "advancement"
+				}
+			]
+			title: "Best Friends"
 			x: 4.65d
 			y: 0.0d
 		}
 		{
-			dependencies: ["577770D8A3DD2BD0"]
+			dependencies: [
+				"577770D8A3DD2BD0"
+			]
+			description: [
+				"Amber ore shows up underground. Every piece you pick up goes straight into your amber bank."
+				"Spend it at the Trading Post beside a village stadium. Mine some amber."
+			]
 			hide_until_deps_complete: true
-			id: "3C05722C810C561A"
-			rewards: [{
-				id: "3FBCB86F51CA32A4"
-				type: "xp"
-				xp: 30
-			}]
-			tasks: [{
-				count: 8L
-				id: "38B24F47C84FC660"
-				item: { count: 1, id: "dinomon:amber" }
-				type: "item"
-			}]
+			id: "A35D20F2DBBCF4E8"
+			rewards: [
+				{
+					id: "C44088587AE10046"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "The currency of the past"
+			tasks: [
+				{
+					advancement: "dinomon:amber"
+					criterion: ""
+					id: "38B24F47C84FC660"
+					type: "advancement"
+				}
+			]
+			title: "Amber Prospector"
 			x: 1.55d
 			y: -1.55d
 		}
 		{
+			dependencies: [
+				"A35D20F2DBBCF4E8"
+			]
+			description: [
+				"Old dig sites are scattered across the world, with rough fossils still in the ground."
+				"A brush helps with the delicate work."
+			]
 			hide_until_deps_complete: true
 			id: "5B5C6D349F591E16"
 			rewards: [
@@ -148,95 +209,149 @@
 					type: "item"
 				}
 				{
-					count: 4
-					id: "65073E0ED857940F"
+					id: "B9508382E818ADEF"
 					item: {
-						count: 1
+						count: 4
 						id: "dinomon:amber"
 					}
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:dig_site"
-				criterion: ""
-				id: "1038302EF1A11099"
-				type: "advancement"
-			}]
+			subtitle: "Find an abandoned dig site"
+			tasks: [
+				{
+					advancement: "dinomon:dig_site"
+					criterion: ""
+					id: "1038302EF1A11099"
+					type: "advancement"
+				}
+			]
+			title: "Into the Dig"
 			x: 3.1d
 			y: -1.55d
 		}
 		{
-			dependencies: ["5B5C6D349F591E16"]
+			dependencies: [
+				"5B5C6D349F591E16"
+			]
+			description: [
+				"Right-click a Cleaning Table with a rough fossil to excavate it by hand."
+				"Hammer away the hard rock, pick at the clay, and brush the last dust off the bone. Hit the bone and it cracks."
+				"Careful work and a better brush give better quality. Your first four fossils make one whole skeleton."
+			]
 			hide_until_deps_complete: true
 			id: "04D3B1FA9FF3D449"
-			rewards: [{
-				count: 4
-				id: "5ABCC473292444AC"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			rewards: [
+				{
+					id: "5ABCC473292444AC"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7AF286B0BF85C5FB"
-				item: { count: 1, id: "dinomon:cleaning_table" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a Cleaning Table"
+			tasks: [
+				{
+					id: "94578F50C84B610A"
+					item: {
+						count: 1
+						id: "dinomon:cleaning_table"
+					}
+					type: "item"
+				}
+			]
+			title: "Chip It Out"
 			x: 4.65d
 			y: -1.55d
 		}
 		{
-			dependencies: ["04D3B1FA9FF3D449"]
+			dependencies: [
+				"04D3B1FA9FF3D449"
+			]
+			description: [
+				"Skeleton pieces hold DNA: the skull the most, then torso, legs and tail. A whole skeleton adds up to one full genome."
+				"Pick up a vial and click it onto another of the same species to combine them. Shed scales, petrified eggs,"
+				"frozen carcasses in the snow and bones in tar pits hold DNA too."
+			]
 			hide_until_deps_complete: true
-			id: "56C1CC871159C084"
-			rewards: [{
-				count: 4
-				id: "5BC57C8F6ABA99FD"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			id: "FB8680EC40384A60"
+			rewards: [
+				{
+					id: "DA794D410CE61C37"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "0B16DE879D113AB7"
-				item: { count: 1, id: "dinomon:dna_extractor" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a DNA Extractor"
+			tasks: [
+				{
+					id: "0B16DE879D113AB7"
+					item: {
+						count: 1
+						id: "dinomon:dna_extractor"
+					}
+					type: "item"
+				}
+			]
+			title: "DNA Lab"
 			x: 5.42d
 			y: -3.1d
 		}
 		{
+			dependencies: [
+				"FB8680EC40384A60"
+			]
+			description: [
+				"The heart of any paleontologist's lab: an incubator. It needs a 100% DNA vial and biomass (crops, meat, fish or bone)."
+				"Small dinos grow in about 2 minutes, big ones take up to 10."
+			]
 			hide_until_deps_complete: true
-			id: "4C075636F191ECC1"
-			rewards: [{
-				count: 4
-				id: "120CDA13D92E7E3C"
-				item: {
-					count: 1
-					id: "minecraft:hay_block"
+			id: "EB341818BB1B6871"
+			rewards: [
+				{
+					id: "120CDA13D92E7E3C"
+					item: {
+						count: 4
+						id: "minecraft:hay_block"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "339B5D244CAF8510"
-				item: { count: 1, id: "dinomon:revival_chamber" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a Revival Chamber"
+			tasks: [
+				{
+					id: "339B5D244CAF8510"
+					item: {
+						count: 1
+						id: "dinomon:revival_chamber"
+					}
+					type: "item"
+				}
+			]
+			title: "The Revival Chamber"
 			x: 6.2d
 			y: -1.55d
 		}
 		{
+			dependencies: [
+				"EB341818BB1B6871"
+			]
+			description: [
+				"Load a complete DNA vial, feed the chamber biomass, and watch the embryo grow. Right-click when it's ready."
+				"A full skeleton of the same species on a Skeleton Stand nearby gives a quality bonus."
+			]
 			hide_until_deps_complete: true
-			id: "5A7C5957BF7CFBB5"
+			id: "B4997D4F33819AE6"
 			rewards: [
 				{
-					count: 3
-					id: "64236462A712862A"
+					id: "C15E2D35229629F1"
 					item: {
-						count: 1
+						count: 4
 						id: "dinomon:healing_salve"
 					}
 					type: "item"
@@ -249,16 +364,26 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				advancement: "dinomon:first_revival"
-				criterion: ""
-				id: "7AE74E694D54C710"
-				type: "advancement"
-			}]
+			subtitle: "Revive a dino"
+			tasks: [
+				{
+					advancement: "dinomon:first_revival"
+					criterion: ""
+					id: "7AE74E694D54C710"
+					type: "advancement"
+				}
+			]
+			title: "It's Alive!"
 			x: 7.75d
 			y: -1.55d
 		}
 		{
+			dependencies: [
+				"B4997D4F33819AE6"
+			]
+			description: [
+				"Revived and hatched dinos start small. Raise one all the way to adulthood."
+			]
 			hide_until_deps_complete: true
 			id: "072A6B962BEF0746"
 			rewards: [
@@ -279,100 +404,162 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:raised_right"
-				criterion: ""
-				id: "122E038AF15BE585"
-				type: "advancement"
-			}]
+			subtitle: "From hatchling to adult"
+			tasks: [
+				{
+					advancement: "dinomon:raised_right"
+					criterion: ""
+					id: "122E038AF15BE585"
+					type: "advancement"
+				}
+			]
+			title: "Raised Right"
 			x: 9.3d
 			y: -1.55d
 		}
 		{
+			dependencies: [
+				"B4997D4F33819AE6"
+			]
+			description: [
+				"Craft a Dino Saddle and ride one of your grown dinos."
+			]
 			hide_until_deps_complete: true
 			id: "053B343B474A054E"
-			rewards: [{
-				id: "464A88E1A2E43A83"
-				item: {
-					count: 1
-					id: "dinomon:sprint_serum"
+			rewards: [
+				{
+					id: "A2D88B8FB28CC9A1"
+					item: {
+						count: 1
+						id: "dinomon:sprint_serum"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "65D4B28E58D45C54"
-				item: { count: 1, id: "dinomon:dino_saddle" }
-				type: "item"
-			}]
+			]
+			subtitle: "Ride your dino"
+			tasks: [
+				{
+					id: "65D4B28E58D45C54"
+					item: {
+						count: 1
+						id: "dinomon:dino_saddle"
+					}
+					type: "item"
+				}
+			]
+			title: "Saddle Up"
 			x: 9.3d
 			y: -3.1d
 		}
 		{
+			dependencies: [
+				"B4997D4F33819AE6"
+			]
+			description: [
+				"Many dinos have a field ability: felling trees, breaking rock, lighting the way and more."
+				"Press &eG&r to use your lead dino's ability."
+			]
 			hide_until_deps_complete: true
 			id: "79DAAA738EF4DB6A"
-			rewards: [{
-				id: "30DF77402ABAD20F"
-				type: "xp"
-				xp: 60
-			}]
-			tasks: [{
-				advancement: "dinomon:field_work"
-				criterion: ""
-				id: "6267CDA4F6CB4727"
-				type: "advancement"
-			}]
+			rewards: [
+				{
+					id: "F571A8C717697E4E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			subtitle: "Use a field ability"
+			tasks: [
+				{
+					advancement: "dinomon:field_work"
+					criterion: ""
+					id: "FDCC71579EF5C5FD"
+					type: "advancement"
+				}
+			]
+			title: "Put to Work"
 			x: 7.75d
 			y: -3.1d
 		}
 		{
-			dependencies: ["072A6B962BEF0746"]
+			dependencies: [
+				"072A6B962BEF0746"
+			]
+			description: [
+				"Mount complete skeletons on Skeleton Stands and place a Museum Plaque among them."
+				"Right-click the plaque to see your rating. Rare species and high-quality bones score the most."
+				"Every new tier earns a gift, and visitors leave amber donations every day."
+			]
 			hide_until_deps_complete: true
 			id: "58FF5805D025A3E7"
-			rewards: [{
-				count: 4
-				id: "5FEE3FE2CF385AC5"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			rewards: [
+				{
+					id: "5FEE3FE2CF385AC5"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7299C566A519F689"
-				item: { count: 1, id: "dinomon:museum_plaque" }
-				type: "item"
-			}]
+			]
+			subtitle: "Place a Museum Plaque"
+			tasks: [
+				{
+					id: "89AF4CAE1E3AE0FB"
+					item: {
+						count: 1
+						id: "dinomon:museum_plaque"
+					}
+					type: "item"
+				}
+			]
+			title: "Open a Museum"
 			x: 10.85d
 			y: -3.1d
 		}
 		{
-			dependencies: ["58FF5805D025A3E7"]
+			dependencies: [
+				"58FF5805D025A3E7"
+			]
+			description: [
+				"Keep filling your halls."
+			]
 			hide_until_deps_complete: true
 			id: "1CEEB32B90CDD866"
-			rewards: [{
-				id: "7498F7D7847C0E6E"
-				type: "xp"
-				xp: 200
-			}]
-			tasks: [{
-				advancement: "dinomon:museum_silver"
-				criterion: ""
-				id: "13792D1E620EADB3"
-				type: "advancement"
-			}]
+			rewards: [
+				{
+					id: "7498F7D7847C0E6E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Reach a Silver museum rating"
+			tasks: [
+				{
+					advancement: "dinomon:museum_silver"
+					criterion: ""
+					id: "13792D1E620EADB3"
+					type: "advancement"
+				}
+			]
+			title: "Popular Exhibit"
 			x: 12.4d
 			y: -3.1d
 		}
 		{
-			dependencies: ["1CEEB32B90CDD866"]
+			dependencies: [
+				"1CEEB32B90CDD866"
+			]
+			description: [
+				"A collection to rival any in the world."
+			]
 			hide_until_deps_complete: true
 			id: "0A815ADC263B7ED5"
 			rewards: [
 				{
-					count: 32
 					id: "5EF2C00BC028922B"
 					item: {
-						count: 1
+						count: 32
 						id: "dinomon:amber"
 					}
 					type: "item"
@@ -384,117 +571,170 @@
 				}
 			]
 			shape: "octagon"
-			tasks: [{
-				advancement: "dinomon:museum_platinum"
-				criterion: ""
-				id: "66D16C283E447FB6"
-				type: "advancement"
-			}]
+			subtitle: "Reach a Platinum museum rating"
+			tasks: [
+				{
+					advancement: "dinomon:museum_platinum"
+					criterion: ""
+					id: "66D16C283E447FB6"
+					type: "advancement"
+				}
+			]
+			title: "Natural History"
 			x: 13.95d
 			y: -3.1d
 		}
 		{
-			dependencies: ["072A6B962BEF0746"]
+			dependencies: [
+				"072A6B962BEF0746"
+			]
+			description: [
+				"Pair two compatible dinos to produce eggs with inherited traits."
+			]
 			hide_until_deps_complete: true
 			id: "3CCC48DE505B05BF"
-			rewards: [{
-				count: 2
-				id: "29A581A83E23EC7E"
-				item: {
-					count: 1
-					id: "dinomon:hatchling_formula"
+			rewards: [
+				{
+					id: "F29528E43ED9E7AC"
+					item: {
+						count: 2
+						id: "dinomon:hatchling_formula"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "17EE6CF87500C972"
-				item: { count: 1, id: "dinomon:breeding_chamber" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a Breeding Chamber"
+			tasks: [
+				{
+					id: "919BC4229978F14B"
+					item: {
+						count: 1
+						id: "dinomon:breeding_chamber"
+					}
+					type: "item"
+				}
+			]
+			title: "New Generations"
 			x: 12.4d
 			y: -1.55d
 		}
 		{
+			dependencies: [
+				"B707DA2376D75368"
+			]
+			description: [
+				"Walk up to a wild dino to start a battle. Win it with your party."
+			]
 			hide_until_deps_complete: true
 			id: "7D0FF20C54D56BC6"
 			rewards: [
 				{
-					count: 3
-					id: "3985A9DF0F3AF08E"
+					id: "EFF8206C3A448678"
+					item: {
+						count: 3
+						id: "dinomon:healing_salve"
+					}
+					type: "item"
+				}
+				{
+					id: "F1782EEE05F8627E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			subtitle: "Win a wild battle"
+			tasks: [
+				{
+					advancement: "dinomon:wild_win"
+					criterion: ""
+					id: "748EF4C35CAC0708"
+					type: "advancement"
+				}
+			]
+			title: "Wild at Heart"
+			x: 1.55d
+			y: 1.55d
+		}
+		{
+			dependencies: [
+				"7D0FF20C54D56BC6"
+			]
+			description: [
+				"A knocked-out dino won't fight again until it is healed. Salves heal; a Revival Herb wakes a KO'd dino."
+				"Sleeping in a bed heals your whole team."
+			]
+			hide_until_deps_complete: true
+			id: "54A0AA179C7A9E44"
+			rewards: [
+				{
+					id: "17E3914DB225DC13"
+					item: {
+						count: 2
+						id: "dinomon:revival_herb"
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Craft Healing Salves"
+			tasks: [
+				{
+					count: 4L
+					id: "6D2945373D773D69"
 					item: {
 						count: 1
 						id: "dinomon:healing_salve"
 					}
 					type: "item"
 				}
-				{
-					id: "4E5E4A67325F1B29"
-					type: "xp"
-					xp: 40
-				}
 			]
-			tasks: [{
-				advancement: "dinomon:wild_win"
-				criterion: ""
-				id: "748EF4C35CAC0708"
-				type: "advancement"
-			}]
-			x: 1.55d
-			y: 1.55d
-		}
-		{
-			dependencies: ["7D0FF20C54D56BC6"]
-			hide_until_deps_complete: true
-			id: "54A0AA179C7A9E44"
-			rewards: [{
-				count: 2
-				id: "17E3914DB225DC13"
-				item: {
-					count: 1
-					id: "dinomon:revival_herb"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6D2945373D773D69"
-				item: { count: 1, id: "dinomon:healing_salve" }
-				type: "item"
-			}]
+			title: "Field Medic"
 			x: 1.55d
 			y: 3.1d
 		}
 		{
-			dependencies: ["54A0AA179C7A9E44"]
+			dependencies: [
+				"54A0AA179C7A9E44"
+			]
+			description: [
+				"Tar pits trap young dinos. Pull one free and it may take a liking to you."
+			]
 			hide_until_deps_complete: true
-			id: "58E54FC88DABF41E"
+			id: "FF16DE8FCBB0CD47"
 			rewards: [
 				{
-					count: 2
-					id: "3574F8B232A0BF89"
+					id: "925760EF5A11B589"
 					item: {
-						count: 1
+						count: 2
 						id: "dinomon:mud_pack"
 					}
 					type: "item"
 				}
 				{
-					id: "004FC01E19CD98C5"
+					id: "FA7B17306AE57B7F"
 					type: "xp"
 					xp: 60
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:tar_rescue"
-				criterion: ""
-				id: "0067487650D94790"
-				type: "advancement"
-			}]
+			subtitle: "Save a dino from the tar"
+			tasks: [
+				{
+					advancement: "dinomon:tar_rescue"
+					criterion: ""
+					id: "EF0391F32DEE9464"
+					type: "advancement"
+				}
+			]
+			title: "Sticky Situation"
 			x: 3.1d
 			y: 3.1d
 		}
 		{
-			dependencies: ["7D0FF20C54D56BC6"]
+			dependencies: [
+				"7D0FF20C54D56BC6"
+			]
+			description: [
+				"Some dinos travel in herds. Take on the whole group in a multi battle."
+			]
 			hide_until_deps_complete: true
 			id: "32208E44761FEAC0"
 			rewards: [
@@ -512,22 +752,31 @@
 					xp: 80
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:herd_win"
-				criterion: ""
-				id: "557E8348C0CC6524"
-				type: "advancement"
-			}]
+			subtitle: "Beat a whole herd"
+			tasks: [
+				{
+					advancement: "dinomon:herd_win"
+					criterion: ""
+					id: "557E8348C0CC6524"
+					type: "advancement"
+				}
+			]
+			title: "Stampede Survivor"
 			x: 3.1d
 			y: 1.55d
 		}
 		{
-			dependencies: ["32208E44761FEAC0"]
+			dependencies: [
+				"32208E44761FEAC0"
+			]
+			description: [
+				"Wild nests are guarded. Win the fight and claim an egg to hatch yourself."
+			]
 			hide_until_deps_complete: true
 			id: "667985C5AEA2AAB0"
 			rewards: [
 				{
-					id: "77D12636EA2C6ED5"
+					id: "C754E238869D401B"
 					item: {
 						count: 1
 						id: "dinomon:hatchling_formula"
@@ -540,22 +789,31 @@
 					xp: 80
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:nest_egg"
-				criterion: ""
-				id: "3C1500448B3E58F4"
-				type: "advancement"
-			}]
+			subtitle: "Claim an egg from a wild nest"
+			tasks: [
+				{
+					advancement: "dinomon:nest_egg"
+					criterion: ""
+					id: "B1E34ED1D58F2C65"
+					type: "advancement"
+				}
+			]
+			title: "Nest Raider"
 			x: 4.65d
 			y: 1.55d
 		}
 		{
-			dependencies: ["667985C5AEA2AAB0"]
+			dependencies: [
+				"667985C5AEA2AAB0"
+			]
+			description: [
+				"Rampaging alphas are bigger, meaner and stronger than any wild dino. Be ready."
+			]
 			hide_until_deps_complete: true
-			id: "1CABADC553916679"
+			id: "A2486AA71246A0B3"
 			rewards: [
 				{
-					id: "10FC368C37352098"
+					id: "86918DD444A83F4C"
 					item: {
 						count: 1
 						id: "dinomon:hardy_heart"
@@ -570,65 +828,95 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				advancement: "dinomon:alpha_hunter"
-				criterion: ""
-				id: "5C008CC31A0D10CE"
-				type: "advancement"
-			}]
+			subtitle: "Defeat a Rampaging alpha"
+			tasks: [
+				{
+					advancement: "dinomon:alpha_hunter"
+					criterion: ""
+					id: "5C008CC31A0D10CE"
+					type: "advancement"
+				}
+			]
+			title: "Alpha Hunter"
 			x: 6.2d
 			y: 1.55d
 		}
 		{
-			dependencies: ["7D0FF20C54D56BC6"]
+			dependencies: [
+				"7D0FF20C54D56BC6"
+			]
+			description: [
+				"The Fang Syndicate poaches dinos and raids villages. Their outposts fly red banners."
+			]
 			hide_until_deps_complete: true
-			id: "07BC634041304F73"
-			rewards: [{
-				id: "3C8E7C4E90F827EE"
-				item: {
-					count: 1
-					id: "minecraft:spyglass"
+			id: "B427A92E9000D42A"
+			rewards: [
+				{
+					id: "B08EAD1818DE780E"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "dinomon:outpost"
-				criterion: ""
-				id: "2B4980D36561C329"
-				type: "advancement"
-			}]
+			]
+			subtitle: "Find a Syndicate outpost"
+			tasks: [
+				{
+					advancement: "dinomon:outpost"
+					criterion: ""
+					id: "B5ECCCB93D3BC6F9"
+					type: "advancement"
+				}
+			]
+			title: "Enemy Territory"
 			x: 1.55d
 			y: 4.65d
 		}
 		{
+			dependencies: [
+				"B427A92E9000D42A"
+			]
+			description: [
+				"Beat a Fang Syndicate grunt in battle."
+			]
 			hide_until_deps_complete: true
-			id: "6173D8414CB38199"
+			id: "9D2FAA326F371990"
 			rewards: [
 				{
-					count: 6
 					id: "5A0B60BAEA0E1CB2"
 					item: {
-						count: 1
+						count: 6
 						id: "dinomon:amber"
 					}
 					type: "item"
 				}
 				{
-					id: "7701259201A7DA62"
+					id: "CF23ACCAE1022CA5"
 					type: "xp"
 					xp: 60
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:grunt"
-				criterion: ""
-				id: "3C9537844C9B6EB5"
-				type: "advancement"
-			}]
+			subtitle: "Defeat a Syndicate grunt"
+			tasks: [
+				{
+					advancement: "dinomon:grunt"
+					criterion: ""
+					id: "C6369500CE165872"
+					type: "advancement"
+				}
+			]
+			title: "Poacher Problem"
 			x: 3.1d
 			y: 4.65d
 		}
 		{
+			dependencies: [
+				"9D2FAA326F371990"
+			]
+			description: [
+				"When the Syndicate raids a village or ambushes a caravan, help drive them off."
+			]
 			hide_until_deps_complete: true
 			id: "4C04971B5DFCAD69"
 			rewards: [
@@ -646,21 +934,31 @@
 					xp: 120
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:raid_defended"
-				criterion: ""
-				id: "106A6C96CA3A75A4"
-				type: "advancement"
-			}]
+			subtitle: "Defend a village from a raid"
+			tasks: [
+				{
+					advancement: "dinomon:raid_defended"
+					criterion: ""
+					id: "CCBBC8CA2C523EE5"
+					type: "advancement"
+				}
+			]
+			title: "Ranger of the Plains"
 			x: 4.65d
 			y: 3.88d
 		}
 		{
+			dependencies: [
+				"9D2FAA326F371990"
+			]
+			description: [
+				"Villagers will tell you about a beast that terrorized them. Track it down."
+			]
 			hide_until_deps_complete: true
-			id: "05179EC5D01687D9"
+			id: "8E353B845E43D917"
 			rewards: [
 				{
-					id: "17AD7AFDA0478411"
+					id: "DFC21A75633C227B"
 					item: {
 						count: 1
 						id: "dinomon:temper_tonic"
@@ -668,50 +966,71 @@
 					type: "item"
 				}
 				{
-					id: "2F70DEA2B4FD5A5C"
+					id: "9DA776B30D70CF60"
 					type: "xp"
 					xp: 120
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:avenger"
-				criterion: ""
-				id: "59B90D9B96C74A00"
-				type: "advancement"
-			}]
+			subtitle: "Hunt the beast that hurt a village"
+			tasks: [
+				{
+					advancement: "dinomon:avenger"
+					criterion: ""
+					id: "59B90D9B96C74A00"
+					type: "advancement"
+				}
+			]
+			title: "Avenger"
 			x: 4.65d
 			y: 5.42d
 		}
 		{
-			dependencies: ["4C04971B5DFCAD69"]
+			dependencies: [
+				"4C04971B5DFCAD69"
+				"8E353B845E43D917"
+			]
+			description: [
+				"Corrupted creatures roam at night with glowing eyes. Defeat one and burn the corruption out."
+				"Ember Shards are the key."
+			]
 			hide_until_deps_complete: true
-			id: "762688583BB83964"
+			id: "D107CE78D1904833"
 			rewards: [
 				{
-					count: 2
-					id: "75A9640256E6A179"
+					id: "89A662493F8C329A"
 					item: {
-						count: 1
+						count: 2
 						id: "dinomon:ember_shard"
 					}
 					type: "item"
 				}
 				{
-					id: "691C65D81CC2A791"
+					id: "EB1AEBE0EDEDADC3"
 					type: "xp"
 					xp: 150
 				}
 			]
-			tasks: [{
-				advancement: "dinomon:purifier"
-				criterion: ""
-				id: "74B3CECCD6484BD7"
-				type: "advancement"
-			}]
+			subtitle: "Burn out a corruption"
+			tasks: [
+				{
+					advancement: "dinomon:purifier"
+					criterion: ""
+					id: "B032D1005ECA0F61"
+					type: "advancement"
+				}
+			]
+			title: "Purifier"
 			x: 6.2d
 			y: 4.65d
 		}
 		{
+			dependencies: [
+				"D107CE78D1904833"
+				"A2486AA71246A0B3"
+			]
+			description: [
+				"The Syndicate Warlord leads the poachers. Build your strongest party and end this."
+			]
 			hide_until_deps_complete: true
 			id: "42084A3FC334B23E"
 			rewards: [
@@ -724,50 +1043,74 @@
 					type: "item"
 				}
 				{
-					id: "58EDD720F546B584"
+					id: "EF00F424C7D8B09A"
 					type: "xp"
 					xp: 300
 				}
 			]
 			shape: "octagon"
 			size: 2.0d
-			tasks: [{
-				advancement: "dinomon:warlord"
-				criterion: ""
-				id: "3CB51961D70D6000"
-				type: "advancement"
-			}]
+			subtitle: "Defeat a Syndicate Warlord"
+			tasks: [
+				{
+					advancement: "dinomon:warlord"
+					criterion: ""
+					id: "E4F97560AC348213"
+					type: "advancement"
+				}
+			]
+			title: "Warlord Slayer"
 			x: 7.75d
 			y: 4.65d
 		}
 		{
+			dependencies: [
+				"A2486AA71246A0B3"
+			]
+			description: [
+				"Each element has a site somewhere in the world, guarded by a Rampaging alpha:"
+				"an ice cave, a volcanic caldera, a coastal reef ruin, a windswept spire, a jungle ruin,"
+				"a badlands fossil wall, a swamp bone pit and an amber temple."
+				"Beat each guardian in battle to win its Element Key."
+			]
 			hide_until_deps_complete: true
 			id: "5704462D293154C3"
-			rewards: [{
-				id: "19D124C6CB34C849"
-				type: "xp"
-				xp: 500
-			}]
+			rewards: [
+				{
+					id: "19D124C6CB34C849"
+					type: "xp"
+					xp: 500
+				}
+			]
 			shape: "octagon"
-			tasks: [{
-				advancement: "dinomon:all_keys"
-				criterion: ""
-				id: "35317BB4BCF69B7F"
-				type: "advancement"
-			}]
+			subtitle: "Win all eight Element Keys"
+			tasks: [
+				{
+					advancement: "dinomon:all_keys"
+					criterion: ""
+					id: "35317BB4BCF69B7F"
+					type: "advancement"
+				}
+			]
+			title: "Keeper of the Eight"
 			x: 7.75d
 			y: 3.1d
 		}
 		{
-			dependencies: ["5704462D293154C3"]
+			dependencies: [
+				"5704462D293154C3"
+			]
+			description: [
+				"The Primal Altar waits at the heart of the amber temple. With all eight keys, it opens."
+				"Beyond lies the Lost Valley: towering terrain, every kind of dino, and the strongest wild creatures in the world."
+			]
 			hide_until_deps_complete: true
-			id: "7ED51D751BC957DD"
+			id: "D038C3613B3E8534"
 			rewards: [
 				{
-					count: 32
 					id: "0533772F7657708D"
 					item: {
-						count: 1
+						count: 32
 						id: "dinomon:amber"
 					}
 					type: "item"
@@ -780,200 +1123,323 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			tasks: [{
-				advancement: "dinomon:lost_valley"
-				criterion: ""
-				id: "40BDE5BB6423AFA5"
-				type: "advancement"
-			}]
+			subtitle: "Open the Primal Altar"
+			tasks: [
+				{
+					advancement: "dinomon:lost_valley"
+					criterion: ""
+					id: "40BDE5BB6423AFA5"
+					type: "advancement"
+				}
+			]
+			title: "The Lost Valley"
 			x: 9.3d
 			y: 3.1d
 		}
 		{
-			dependencies: ["7D0FF20C54D56BC6"]
+			dependencies: [
+				"7D0FF20C54D56BC6"
+			]
+			description: [
+				"League arenas stand in savanna villages: sand floors, stone stands and a leader on a golden dais."
+				"Right-click the leader to take your license test. Their team is built for the rank you're trying to earn."
+				"Each license comes with a better brush, and better brushes clean better fossils."
+			]
 			hide_until_deps_complete: true
 			id: "4A17B373767326F4"
-			rewards: [{
-				count: 4
-				id: "61B297DB62F057A0"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			rewards: [
+				{
+					id: "B134FDE558106FD4"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			shape: "hexagon"
-			tasks: [{
-				advancement: "dinomon:license_bronze"
-				criterion: ""
-				id: "2C120B70BD07CA6B"
-				type: "advancement"
-			}]
+			subtitle: "Beat a League leader"
+			tasks: [
+				{
+					advancement: "dinomon:license_bronze"
+					criterion: ""
+					id: "2C120B70BD07CA6B"
+					type: "advancement"
+				}
+			]
+			title: "Bronze License"
 			x: 3.1d
 			y: 6.2d
 		}
 		{
-			dependencies: ["4A17B373767326F4"]
+			dependencies: [
+				"4A17B373767326F4"
+			]
+			description: [
+				"Back to any League arena. The test gets harder with every rank."
+			]
 			hide_until_deps_complete: true
-			id: "40A48CBE1314440B"
-			rewards: [{
-				id: "21F2D47ACED57ABD"
-				type: "xp"
-				xp: 200
-			}]
+			id: "8DD4C2434BF3A50C"
+			rewards: [
+				{
+					id: "E281B8A18706A789"
+					type: "xp"
+					xp: 200
+				}
+			]
 			shape: "hexagon"
-			tasks: [{
-				advancement: "dinomon:license_silver"
-				criterion: ""
-				id: "79CA8D187D794B5F"
-				type: "advancement"
-			}]
+			subtitle: "Beat a League leader again"
+			tasks: [
+				{
+					advancement: "dinomon:license_silver"
+					criterion: ""
+					id: "98B7A0AA1526A7F9"
+					type: "advancement"
+				}
+			]
+			title: "Silver License"
 			x: 4.65d
 			y: 6.2d
 		}
 		{
+			dependencies: [
+				"8DD4C2434BF3A50C"
+			]
+			description: [
+				"Six dinos, all holding gear. Bring your best team."
+			]
 			hide_until_deps_complete: true
-			id: "390605B4993C540B"
-			rewards: [{
-				id: "25ED3B1A72193EC5"
-				type: "xp"
-				xp: 400
-			}]
+			id: "B0B152294810A5EB"
+			rewards: [
+				{
+					id: "FF7FF03F536F220B"
+					type: "xp"
+					xp: 400
+				}
+			]
 			shape: "hexagon"
-			tasks: [{
-				advancement: "dinomon:license_gold"
-				criterion: ""
-				id: "4F025A9B62524F2E"
-				type: "advancement"
-			}]
+			subtitle: "Beat a League leader again"
+			tasks: [
+				{
+					advancement: "dinomon:license_gold"
+					criterion: ""
+					id: "4F025A9B62524F2E"
+					type: "advancement"
+				}
+			]
+			title: "Gold License"
 			x: 6.2d
 			y: 6.2d
 		}
 		{
+			dependencies: [
+				"B0B152294810A5EB"
+			]
+			description: [
+				"Earn the highest rank in the League."
+			]
 			hide_until_deps_complete: true
-			id: "58533607C6F6592E"
+			id: "B0A53A76AF244E4E"
 			rewards: [
 				{
-					count: 16
 					id: "183F201E73426072"
 					item: {
-						count: 1
+						count: 16
 						id: "dinomon:amber"
 					}
 					type: "item"
 				}
 				{
-					id: "7746BAD1B5ED6ED3"
+					id: "F237594654522D71"
 					type: "xp"
 					xp: 800
 				}
 			]
 			shape: "octagon"
 			size: 1.5d
-			tasks: [{
-				advancement: "dinomon:license_master"
-				criterion: ""
-				id: "388C04160DDEBCC7"
-				type: "advancement"
-			}]
+			subtitle: "The final license test"
+			tasks: [
+				{
+					advancement: "dinomon:license_master"
+					criterion: ""
+					id: "DF9AB70F5E265832"
+					type: "advancement"
+				}
+			]
+			title: "Master Fighter"
 			x: 7.75d
 			y: 6.2d
 		}
 		{
-			dependencies: ["5B5C6D349F591E16"]
+			dependencies: [
+				"5B5C6D349F591E16"
+			]
+			description: [
+				"Your best brush sets the quality range of every fossil you excavate, and sweeps clay away faster."
+				"Iron, gold, diamond and amber brushes each raise the range. Higher quality fossils revive stronger dinos."
+			]
 			hide_until_deps_complete: true
-			id: "56F8EA14E5874553"
-			rewards: [{
-				count: 4
-				id: "4F32024CCDB5ECC2"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			id: "F8A3E2932A756D2E"
+			rewards: [
+				{
+					id: "4F32024CCDB5ECC2"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "20B17CD14B3FE9E0"
-				item: { count: 1, id: "dinomon:iron_brush" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a better brush"
+			tasks: [
+				{
+					id: "8FF5AEFA7F247EFA"
+					item: {
+						count: 1
+						id: "dinomon:iron_brush"
+					}
+					type: "item"
+				}
+			]
+			title: "A Finer Touch"
 			x: 3.1d
 			y: -3.1d
 		}
 		{
-			dependencies: ["5B5C6D349F591E16"]
+			dependencies: [
+				"5B5C6D349F591E16"
+			]
+			description: [
+				"A Fossil Bag (leather, string and a bone) holds 54 stacks of fossils, skeleton pieces, DNA and amber."
+				"Keep it in your inventory and your finds go straight into it when you pick them up."
+			]
 			hide_until_deps_complete: true
 			id: "6A2C5053092874A6"
-			rewards: [{
-				count: 4
-				id: "42B0CECD8BD4E099"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			rewards: [
+				{
+					id: "D1A215CD653CA0C1"
+					item: {
+						count: 4
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "46416E4510E898E1"
-				item: { count: 1, id: "dinomon:fossil_bag" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a Fossil Bag"
+			tasks: [
+				{
+					id: "46416E4510E898E1"
+					item: {
+						count: 1
+						id: "dinomon:fossil_bag"
+					}
+					type: "item"
+				}
+			]
+			title: "Pack It In"
 			x: 3.1d
 			y: -4.65d
 		}
 		{
-			dependencies: ["3CCC48DE505B05BF"]
+			dependencies: [
+				"3CCC48DE505B05BF"
+			]
+			description: [
+				"A Field Box holds the dinos you aren't carrying. Pick one and press 'Let roam' to let it live around the box."
+				"Roaming dinos learn slowly, and help out: plant-eaters pick and replant ripe crops, big tree-pullers fell trees,"
+				"and hunters guard the field. Put a chest next to the box to collect the harvest."
+			]
 			hide_until_deps_complete: true
-			id: "170A2916144319BB"
-			rewards: [{
-				id: "352865BD6A8A2360"
-				item: {
-					count: 1
-					id: "minecraft:chest"
+			id: "A3D628D6AC21807E"
+			rewards: [
+				{
+					id: "9DB06FE2D2EF5AF4"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6F40093A277DFEC3"
-				item: { count: 1, id: "dinomon:dino_paddock" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a Field Box"
+			tasks: [
+				{
+					id: "BD8DC35071968B09"
+					item: {
+						count: 1
+						id: "dinomon:dino_paddock"
+					}
+					type: "item"
+				}
+			]
+			title: "Home on the Range"
 			x: 12.4d
 			y: 0.0d
 		}
 		{
+			dependencies: [
+				"A3D628D6AC21807E"
+			]
+			description: [
+				"Spare amber has its uses: build with Blocks of Amber and Amber Lamps, or mix Amber Pigment"
+				"(2 amber, a dye and a bottle) and use it on your dino to try its next colour morph."
+				"Spare skeleton pieces? Feed one of a dino's own kind to it for a big XP boost, or sell them to a Paleontologist."
+			]
 			hide_until_deps_complete: true
-			id: "3F625D1D4082673A"
-			rewards: [{
-				count: 6
-				id: "0F18397960BA9C86"
-				item: {
-					count: 1
-					id: "dinomon:amber"
+			id: "F4C9DDB679604269"
+			rewards: [
+				{
+					id: "0F18397960BA9C86"
+					item: {
+						count: 6
+						id: "dinomon:amber"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "43DCEDF1A4362708"
-				item: { count: 1, id: "dinomon:amber_pigment" }
-				type: "item"
-			}]
+			]
+			subtitle: "Craft an Amber Pigment"
+			tasks: [
+				{
+					id: "EC415C7A5EC69ADE"
+					item: {
+						count: 1
+						id: "dinomon:amber_pigment"
+					}
+					type: "item"
+				}
+			]
+			title: "Golden Resin"
 			x: 12.4d
 			y: 1.55d
 		}
 		{
+			dependencies: [
+				"FF16DE8FCBB0CD47"
+			]
+			description: [
+				"Tar is deadly: it drags you under. A Lasso hauls stuck dinos (and friends) out from a distance."
+			]
 			hide_until_deps_complete: true
-			id: "4B8EAFCCB2858711"
-			rewards: [{
-				id: "4F9A6FFCB4D2D5EC"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "1BC02C4C4FCD7D51"
-				item: { count: 1, id: "dinomon:lasso" }
-				type: "item"
-			}]
+			id: "FFD6075120092B08"
+			rewards: [
+				{
+					id: "D59AE53B3FE183D5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			subtitle: "Get a Lasso"
+			tasks: [
+				{
+					id: "1BC02C4C4FCD7D51"
+					item: {
+						count: 1
+						id: "dinomon:lasso"
+					}
+					type: "item"
+				}
+			]
+			title: "Rope Trick"
 			x: 3.1d
 			y: 3.88d
 		}
@@ -982,35 +1448,47 @@
 				"3CCC48DE505B05BF"
 				"42084A3FC334B23E"
 				"60F4C65824A570DE"
+				"B0A53A76AF244E4E"
+			]
+			description: [
+				"Fill the Field Journal with every species in the codex."
+				"The greatest paleontologist who ever lived."
 			]
 			hide_until_deps_complete: true
 			id: "7A65751A4DE31819"
 			rewards: [
 				{
-					count: 5
 					id: "72436783D8D3D5BB"
 					item: {
-						count: 1
+						count: 5
 						id: "dinomon:lucky_amber"
 					}
 					type: "item"
 				}
 				{
-					id: "0629C929709B7EC7"
+					id: "F35F4787F842F37B"
 					type: "xp"
 					xp: 1000
 				}
 			]
 			shape: "gear"
 			size: 2.5d
-			tasks: [{
-				advancement: "dinomon:codex_complete"
-				criterion: ""
-				id: "6817F4E19A8B8732"
-				type: "advancement"
-			}]
+			subtitle: "Own every species"
+			tasks: [
+				{
+					advancement: "dinomon:codex_complete"
+					criterion: ""
+					id: "9FE1D2EBD8CF0F9B"
+					type: "advancement"
+				}
+			]
+			title: "Master Paleontologist"
 			x: 14.26d
 			y: 1.55d
 		}
 	]
+	subtitle: [
+		"Dig up the past. Bring it back to life."
+	]
+	title: "Dinomon"
 }
