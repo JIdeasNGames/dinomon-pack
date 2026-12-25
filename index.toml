@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "c813cf14db7198ddc55da5b3207ab24e3135ce7331680cc2fcf06ca1a7905756"
+hash = "303ae49cdde0bdd9e791e4f0d4e9cdc7e7ee748b8bd49cf4e11584dfa70d4cfb"
 metafile = true
 
 [[files]]
@@ -262,5 +262,5 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "e11d60e17cbbd7157b3de0663dbc9abe516950725e1ea8a08528f1808e96b6b0"
+hash = "6f1f2db14a6de6fd9423e2a8b60f1d57a5340d9867ecfa981c8dcc95dcb501cc"
 metafile = true
