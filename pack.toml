@@ -1,12 +1,12 @@
 name = "Dinomon"
 author = "Dinomon"
-version = "0.12.0"
+version = "0.12.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f52124fa01b69f6d78f68c985b49664c709299c6cb1e9fcd800699c4d7fae532"
+hash = "c9a4017e22a326d573a9da09eb052d514ab9de1e739aa97040d57b3abd7415f4"
 
 [versions]
 minecraft = "1.21.1"
