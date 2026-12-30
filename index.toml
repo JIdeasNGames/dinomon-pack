@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "2306eeb990c884902440ca7eb5374ca31e2af6b34c9b42a030a82fecb8add8a9"
+hash = "aa546917ae4d53bbf8a1bac5065ecd3452f4bc4179397bc1d91552b676fecd7b"
 metafile = true
 
 [[files]]
@@ -197,12 +197,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "1bdf52f70182d549f8da70918c1302437b1279362ce9a822d24e9008b5654e64"
+hash = "82337d699d54e1e1cab7af259e767e2fc8bdc8572f5c2132dbb7641d76e878b4"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "97932b7d3aa83926d3a6be96d9bef2ffde68b9b58edc35db9010394bde014148"
+hash = "721d269ec6944e4e4d48b1cdbd95b1ea8e379710e1e9f89b1bb81cab221851d7"
 metafile = true
 
 [[files]]
