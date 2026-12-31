@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/dinomon.pw.toml"
-hash = "81f139675d0e6b0f25687a8db05698574497a08306726cbcca82200b99fb2278"
+hash = "0a2883f5abe37f10f105404508b3c3d5b53434ceefba8e5bf8ea41a0ccb1831a"
 metafile = true
 
 [[files]]
@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "fa314c84580a3b0fadb519f10f8e3566dec976d4aaa754ae5043fde2bc3de33c"
+hash = "76a5d9842fd82e5e00ad8854e7bfc66428c4dd31e2c94af72a6455c08b923ecc"
 metafile = true
 
 [[files]]
@@ -177,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "5bfadbe5bdc973fa246c11712ea316efd5b62cd3fa0d724afa61c0e6403b6af5"
+hash = "843f8bc8e59505c7c2331827d7f6f271df22ec5720b2d990e2edfef61022cbc4"
 metafile = true
 
 [[files]]
@@ -197,12 +197,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "82337d699d54e1e1cab7af259e767e2fc8bdc8572f5c2132dbb7641d76e878b4"
+hash = "d80d2f525792295e401041109a00af9876c223065e9c670b65b57801af03b3c3"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "721d269ec6944e4e4d48b1cdbd95b1ea8e379710e1e9f89b1bb81cab221851d7"
+hash = "608ed8ba8b454db3ffad1fd2a3d4b5eb8c3d25658ea0f498f734c28f3b17cb45"
 metafile = true
 
 [[files]]
